@@ -1,0 +1,1203 @@
+Person ID,Gender,Age,Occupation,Sleep Duration,Quality of Sleep,Physical Activity Level,Stress Level,BMI Category,Blood Pressure,Heart Rate,Daily Steps,Sleep Disorder
+1,Male,27,Software Engineer,6.1,6,42,6,Overweight,126/83,77,4200,None
+2,Male,28,Doctor,6.2,6,60,8,Normal,125/80,75,10000,None
+3,Male,28,Doctor,6.2,6,60,8,Normal,125/80,75,10000,None
+4,Male,28,Sales Representative,5.9,4,30,8,Obese,140/90,85,3000,Sleep Apnea
+5,Male,28,Sales Representative,5.9,4,30,8,Obese,140/90,85,3000,Sleep Apnea
+6,Male,28,Software Engineer,5.9,4,30,8,Obese,140/90,85,3000,Insomnia
+7,Male,29,Teacher,6.3,6,40,7,Obese,140/90,82,3500,Insomnia
+8,Male,29,Doctor,7.8,7,75,6,Normal,120/80,70,8000,None
+9,Male,29,Doctor,7.8,7,75,6,Normal,120/80,70,8000,None
+10,Male,29,Doctor,7.8,7,75,6,Normal,120/80,70,8000,None
+11,Male,29,Doctor,6.1,6,30,8,Normal,120/80,70,8000,None
+12,Male,29,Doctor,7.8,7,75,6,Normal,120/80,70,8000,None
+13,Male,29,Doctor,6.1,6,30,8,Normal,120/80,70,8000,None
+14,Male,29,Doctor,6,6,30,8,Normal,120/80,70,8000,None
+15,Male,29,Doctor,6,6,30,8,Normal,120/80,70,8000,None
+16,Male,29,Doctor,6,6,30,8,Normal,120/80,70,8000,None
+17,Female,29,Nurse,6.5,5,40,7,Normal Weight,132/87,80,4000,Sleep Apnea
+18,Male,29,Doctor,6,6,30,8,Normal,120/80,70,8000,Sleep Apnea
+19,Female,29,Nurse,6.5,5,40,7,Normal Weight,132/87,80,4000,Insomnia
+20,Male,30,Doctor,7.6,7,75,6,Normal,120/80,70,8000,None
+21,Male,30,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None
+22,Male,30,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None
+23,Male,30,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None
+24,Male,30,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None
+25,Male,30,Doctor,7.8,7,75,6,Normal,120/80,70,8000,None
+26,Male,30,Doctor,7.9,7,75,6,Normal,120/80,70,8000,None
+27,Male,30,Doctor,7.8,7,75,6,Normal,120/80,70,8000,None
+28,Male,30,Doctor,7.9,7,75,6,Normal,120/80,70,8000,None
+29,Male,30,Doctor,7.9,7,75,6,Normal,120/80,70,8000,None
+30,Male,30,Doctor,7.9,7,75,6,Normal,120/80,70,8000,None
+31,Female,30,Nurse,6.4,5,35,7,Normal Weight,130/86,78,4100,Sleep Apnea
+32,Female,30,Nurse,6.4,5,35,7,Normal Weight,130/86,78,4100,Insomnia
+33,Female,31,Nurse,7.9,8,75,4,Normal Weight,117/76,69,6800,None
+34,Male,31,Doctor,6.1,6,30,8,Normal,125/80,72,5000,None
+35,Male,31,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None
+36,Male,31,Doctor,6.1,6,30,8,Normal,125/80,72,5000,None
+37,Male,31,Doctor,6.1,6,30,8,Normal,125/80,72,5000,None
+38,Male,31,Doctor,7.6,7,75,6,Normal,120/80,70,8000,None
+39,Male,31,Doctor,7.6,7,75,6,Normal,120/80,70,8000,None
+40,Male,31,Doctor,7.6,7,75,6,Normal,120/80,70,8000,None
+41,Male,31,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None
+42,Male,31,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None
+43,Male,31,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None
+44,Male,31,Doctor,7.8,7,75,6,Normal,120/80,70,8000,None
+45,Male,31,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None
+46,Male,31,Doctor,7.8,7,75,6,Normal,120/80,70,8000,None
+47,Male,31,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None
+48,Male,31,Doctor,7.8,7,75,6,Normal,120/80,70,8000,None
+49,Male,31,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None
+50,Male,31,Doctor,7.7,7,75,6,Normal,120/80,70,8000,Sleep Apnea
+51,Male,32,Engineer,7.5,8,45,3,Normal,120/80,70,8000,None
+52,Male,32,Engineer,7.5,8,45,3,Normal,120/80,70,8000,None
+53,Male,32,Doctor,6,6,30,8,Normal,125/80,72,5000,None
+54,Male,32,Doctor,7.6,7,75,6,Normal,120/80,70,8000,None
+55,Male,32,Doctor,6,6,30,8,Normal,125/80,72,5000,None
+56,Male,32,Doctor,6,6,30,8,Normal,125/80,72,5000,None
+57,Male,32,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None
+58,Male,32,Doctor,6,6,30,8,Normal,125/80,72,5000,None
+59,Male,32,Doctor,6,6,30,8,Normal,125/80,72,5000,None
+60,Male,32,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None
+61,Male,32,Doctor,6,6,30,8,Normal,125/80,72,5000,None
+62,Male,32,Doctor,6,6,30,8,Normal,125/80,72,5000,None
+63,Male,32,Doctor,6.2,6,30,8,Normal,125/80,72,5000,None
+64,Male,32,Doctor,6.2,6,30,8,Normal,125/80,72,5000,None
+65,Male,32,Doctor,6.2,6,30,8,Normal,125/80,72,5000,None
+66,Male,32,Doctor,6.2,6,30,8,Normal,125/80,72,5000,None
+67,Male,32,Accountant,7.2,8,50,6,Normal Weight,118/76,68,7000,None
+68,Male,33,Doctor,6,6,30,8,Normal,125/80,72,5000,Insomnia
+69,Female,33,Scientist,6.2,6,50,6,Overweight,128/85,76,5500,None
+70,Female,33,Scientist,6.2,6,50,6,Overweight,128/85,76,5500,None
+71,Male,33,Doctor,6.1,6,30,8,Normal,125/80,72,5000,None
+72,Male,33,Doctor,6.1,6,30,8,Normal,125/80,72,5000,None
+73,Male,33,Doctor,6.1,6,30,8,Normal,125/80,72,5000,None
+74,Male,33,Doctor,6.1,6,30,8,Normal,125/80,72,5000,None
+75,Male,33,Doctor,6,6,30,8,Normal,125/80,72,5000,None
+76,Male,33,Doctor,6,6,30,8,Normal,125/80,72,5000,None
+77,Male,33,Doctor,6,6,30,8,Normal,125/80,72,5000,None
+78,Male,33,Doctor,6,6,30,8,Normal,125/80,72,5000,None
+79,Male,33,Doctor,6,6,30,8,Normal,125/80,72,5000,None
+80,Male,33,Doctor,6,6,30,8,Normal,125/80,72,5000,None
+81,Female,34,Scientist,5.8,4,32,8,Overweight,131/86,81,5200,Sleep Apnea
+82,Female,34,Scientist,5.8,4,32,8,Overweight,131/86,81,5200,Sleep Apnea
+83,Male,35,Teacher,6.7,7,40,5,Overweight,128/84,70,5600,None
+84,Male,35,Teacher,6.7,7,40,5,Overweight,128/84,70,5600,None
+85,Male,35,Software Engineer,7.5,8,60,5,Normal Weight,120/80,70,8000,None
+86,Female,35,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None
+87,Male,35,Engineer,7.2,8,60,4,Normal,125/80,65,5000,None
+88,Male,35,Engineer,7.2,8,60,4,Normal,125/80,65,5000,None
+89,Male,35,Engineer,7.3,8,60,4,Normal,125/80,65,5000,None
+90,Male,35,Engineer,7.3,8,60,4,Normal,125/80,65,5000,None
+91,Male,35,Engineer,7.3,8,60,4,Normal,125/80,65,5000,None
+92,Male,35,Engineer,7.3,8,60,4,Normal,125/80,65,5000,None
+93,Male,35,Software Engineer,7.5,8,60,5,Normal Weight,120/80,70,8000,None
+94,Male,35,Lawyer,7.4,7,60,5,Obese,135/88,84,3300,Sleep Apnea
+95,Female,36,Accountant,7.2,8,60,4,Normal,115/75,68,7000,Insomnia
+96,Female,36,Accountant,7.1,8,60,4,Normal,115/75,68,7000,None
+97,Female,36,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None
+98,Female,36,Accountant,7.1,8,60,4,Normal,115/75,68,7000,None
+99,Female,36,Teacher,7.1,8,60,4,Normal,115/75,68,7000,None
+100,Female,36,Teacher,7.1,8,60,4,Normal,115/75,68,7000,None
+101,Female,36,Teacher,7.2,8,60,4,Normal,115/75,68,7000,None
+102,Female,36,Teacher,7.2,8,60,4,Normal,115/75,68,7000,None
+103,Female,36,Teacher,7.2,8,60,4,Normal,115/75,68,7000,None
+104,Male,36,Teacher,6.6,5,35,7,Overweight,129/84,74,4800,Sleep Apnea
+105,Female,36,Teacher,7.2,8,60,4,Normal,115/75,68,7000,Sleep Apnea
+106,Male,36,Teacher,6.6,5,35,7,Overweight,129/84,74,4800,Insomnia
+107,Female,37,Nurse,6.1,6,42,6,Overweight,126/83,77,4200,None
+108,Male,37,Engineer,7.8,8,70,4,Normal Weight,120/80,68,7000,None
+109,Male,37,Engineer,7.8,8,70,4,Normal Weight,120/80,68,7000,None
+110,Male,37,Lawyer,7.4,8,60,5,Normal,130/85,68,8000,None
+111,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None
+112,Male,37,Lawyer,7.4,8,60,5,Normal,130/85,68,8000,None
+113,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None
+114,Male,37,Lawyer,7.4,8,60,5,Normal,130/85,68,8000,None
+115,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None
+116,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None
+117,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None
+118,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None
+119,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None
+120,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None
+121,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None
+122,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None
+123,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None
+124,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None
+125,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None
+126,Female,37,Nurse,7.5,8,60,4,Normal Weight,120/80,70,8000,None
+127,Male,38,Lawyer,7.3,8,60,5,Normal,130/85,68,8000,None
+128,Female,38,Accountant,7.1,8,60,4,Normal,115/75,68,7000,None
+129,Male,38,Lawyer,7.3,8,60,5,Normal,130/85,68,8000,None
+130,Male,38,Lawyer,7.3,8,60,5,Normal,130/85,68,8000,None
+131,Female,38,Accountant,7.1,8,60,4,Normal,115/75,68,7000,None
+132,Male,38,Lawyer,7.3,8,60,5,Normal,130/85,68,8000,None
+133,Male,38,Lawyer,7.3,8,60,5,Normal,130/85,68,8000,None
+134,Female,38,Accountant,7.1,8,60,4,Normal,115/75,68,7000,None
+135,Male,38,Lawyer,7.3,8,60,5,Normal,130/85,68,8000,None
+136,Male,38,Lawyer,7.3,8,60,5,Normal,130/85,68,8000,None
+137,Female,38,Accountant,7.1,8,60,4,Normal,115/75,68,7000,None
+138,Male,38,Lawyer,7.1,8,60,5,Normal,130/85,68,8000,None
+139,Female,38,Accountant,7.1,8,60,4,Normal,115/75,68,7000,None
+140,Male,38,Lawyer,7.1,8,60,5,Normal,130/85,68,8000,None
+141,Female,38,Accountant,7.1,8,60,4,Normal,115/75,68,7000,None
+142,Male,38,Lawyer,7.1,8,60,5,Normal,130/85,68,8000,None
+143,Female,38,Accountant,7.1,8,60,4,Normal,115/75,68,7000,None
+144,Female,38,Accountant,7.1,8,60,4,Normal,115/75,68,7000,None
+145,Male,38,Lawyer,7.1,8,60,5,Normal,130/85,68,8000,Sleep Apnea
+146,Female,38,Lawyer,7.4,7,60,5,Obese,135/88,84,3300,Sleep Apnea
+147,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,Insomnia
+148,Male,39,Engineer,6.5,5,40,7,Overweight,132/87,80,4000,Insomnia
+149,Female,39,Lawyer,6.9,7,50,6,Normal Weight,128/85,75,5500,None
+150,Female,39,Accountant,8,9,80,3,Normal Weight,115/78,67,7500,None
+151,Female,39,Accountant,8,9,80,3,Normal Weight,115/78,67,7500,None
+152,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,None
+153,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,None
+154,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,None
+155,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,None
+156,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,None
+157,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,None
+158,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,None
+159,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,None
+160,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,None
+161,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,None
+162,Female,40,Accountant,7.2,8,55,6,Normal Weight,119/77,73,7300,None
+163,Female,40,Accountant,7.2,8,55,6,Normal Weight,119/77,73,7300,None
+164,Male,40,Lawyer,7.9,8,90,5,Normal,130/85,68,8000,None
+165,Male,40,Lawyer,7.9,8,90,5,Normal,130/85,68,8000,None
+166,Male,41,Lawyer,7.6,8,90,5,Normal,130/85,70,8000,Insomnia
+167,Male,41,Engineer,7.3,8,70,6,Normal Weight,121/79,72,6200,None
+168,Male,41,Lawyer,7.1,7,55,6,Overweight,125/82,72,6000,None
+169,Male,41,Lawyer,7.1,7,55,6,Overweight,125/82,72,6000,None
+170,Male,41,Lawyer,7.7,8,90,5,Normal,130/85,70,8000,None
+171,Male,41,Lawyer,7.7,8,90,5,Normal,130/85,70,8000,None
+172,Male,41,Lawyer,7.7,8,90,5,Normal,130/85,70,8000,None
+173,Male,41,Lawyer,7.7,8,90,5,Normal,130/85,70,8000,None
+174,Male,41,Lawyer,7.7,8,90,5,Normal,130/85,70,8000,None
+175,Male,41,Lawyer,7.6,8,90,5,Normal,130/85,70,8000,None
+176,Male,41,Lawyer,7.6,8,90,5,Normal,130/85,70,8000,None
+177,Male,41,Lawyer,7.6,8,90,5,Normal,130/85,70,8000,None
+178,Male,42,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia
+179,Male,42,Lawyer,7.8,8,90,5,Normal,130/85,70,8000,None
+180,Male,42,Lawyer,7.8,8,90,5,Normal,130/85,70,8000,None
+181,Male,42,Lawyer,7.8,8,90,5,Normal,130/85,70,8000,None
+182,Male,42,Lawyer,7.8,8,90,5,Normal,130/85,70,8000,None
+183,Male,42,Lawyer,7.8,8,90,5,Normal,130/85,70,8000,None
+184,Male,42,Lawyer,7.8,8,90,5,Normal,130/85,70,8000,None
+185,Female,42,Teacher,6.8,6,45,7,Overweight,130/85,78,5000,Sleep Apnea
+186,Female,42,Teacher,6.8,6,45,7,Overweight,130/85,78,5000,Sleep Apnea
+187,Female,43,Teacher,6.7,7,45,4,Overweight,135/90,65,6000,Insomnia
+188,Male,43,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia
+189,Female,43,Teacher,6.7,7,45,4,Overweight,135/90,65,6000,Insomnia
+190,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia
+191,Female,43,Teacher,6.7,7,45,4,Overweight,135/90,65,6000,Insomnia
+192,Male,43,Salesperson,6.4,6,45,7,Overweight,130/85,72,6000,Insomnia
+193,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia
+194,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia
+195,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia
+196,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia
+197,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia
+198,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia
+199,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia
+200,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia
+201,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia
+202,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,Insomnia
+203,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,Insomnia
+204,Male,43,Engineer,6.9,6,47,7,Normal Weight,117/76,69,6800,None
+205,Male,43,Engineer,7.6,8,75,4,Overweight,122/80,68,6800,None
+206,Male,43,Engineer,7.7,8,90,5,Normal,130/85,70,8000,None
+207,Male,43,Engineer,7.7,8,90,5,Normal,130/85,70,8000,None
+208,Male,43,Engineer,7.7,8,90,5,Normal,130/85,70,8000,None
+209,Male,43,Engineer,7.7,8,90,5,Normal,130/85,70,8000,None
+210,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,None
+211,Male,43,Engineer,7.7,8,90,5,Normal,130/85,70,8000,None
+212,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,None
+213,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,None
+214,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,None
+215,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,None
+216,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,None
+217,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,None
+218,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,None
+219,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,Sleep Apnea
+220,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Sleep Apnea
+221,Female,44,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia
+222,Male,44,Salesperson,6.4,6,45,7,Overweight,130/85,72,6000,Insomnia
+223,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia
+224,Male,44,Salesperson,6.4,6,45,7,Overweight,130/85,72,6000,Insomnia
+225,Female,44,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia
+226,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia
+227,Female,44,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia
+228,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia
+229,Female,44,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia
+230,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia
+231,Female,44,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia
+232,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia
+233,Female,44,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia
+234,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia
+235,Female,44,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia
+236,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia
+237,Male,44,Salesperson,6.4,6,45,7,Overweight,130/85,72,6000,Insomnia
+238,Female,44,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia
+239,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia
+240,Male,44,Salesperson,6.4,6,45,7,Overweight,130/85,72,6000,Insomnia
+241,Female,44,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia
+242,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia
+243,Male,44,Salesperson,6.4,6,45,7,Overweight,130/85,72,6000,Insomnia
+244,Female,44,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia
+245,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia
+246,Female,44,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia
+247,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia
+248,Male,44,Engineer,6.8,7,45,7,Overweight,130/85,78,5000,Insomnia
+249,Male,44,Salesperson,6.4,6,45,7,Overweight,130/85,72,6000,None
+250,Male,44,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,None
+251,Female,45,Teacher,6.8,7,30,6,Overweight,135/90,65,6000,Insomnia
+252,Female,45,Teacher,6.8,7,30,6,Overweight,135/90,65,6000,Insomnia
+253,Female,45,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia
+254,Female,45,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia
+255,Female,45,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia
+256,Female,45,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia
+257,Female,45,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia
+258,Female,45,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia
+259,Female,45,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia
+260,Female,45,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia
+261,Female,45,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia
+262,Female,45,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,None
+263,Female,45,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,None
+264,Female,45,Manager,6.9,7,55,5,Overweight,125/82,75,5500,None
+265,Male,48,Doctor,7.3,7,65,5,Obese,142/92,83,3500,Insomnia
+266,Female,48,Nurse,5.9,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
+267,Male,48,Doctor,7.3,7,65,5,Obese,142/92,83,3500,Insomnia
+268,Female,49,Nurse,6.2,6,90,8,Overweight,140/95,75,10000,None
+269,Female,49,Nurse,6,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
+270,Female,49,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
+271,Female,49,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
+272,Female,49,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
+273,Female,49,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
+274,Female,49,Nurse,6.2,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
+275,Female,49,Nurse,6.2,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
+276,Female,49,Nurse,6.2,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
+277,Male,49,Doctor,8.1,9,85,3,Obese,139/91,86,3700,Sleep Apnea
+278,Male,49,Doctor,8.1,9,85,3,Obese,139/91,86,3700,Sleep Apnea
+279,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Insomnia
+280,Female,50,Engineer,8.3,9,30,3,Normal,125/80,65,5000,None
+281,Female,50,Nurse,6,6,90,8,Overweight,140/95,75,10000,None
+282,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
+283,Female,50,Nurse,6,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
+284,Female,50,Nurse,6,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
+285,Female,50,Nurse,6,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
+286,Female,50,Nurse,6,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
+287,Female,50,Nurse,6,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
+288,Female,50,Nurse,6,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
+289,Female,50,Nurse,6,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
+290,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
+291,Female,50,Nurse,6,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
+292,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
+293,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
+294,Female,50,Nurse,6,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
+295,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
+296,Female,50,Nurse,6,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
+297,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
+298,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
+299,Female,51,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None
+300,Female,51,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None
+301,Female,51,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None
+302,Female,51,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None
+303,Female,51,Nurse,7.1,7,55,6,Normal Weight,125/82,72,6000,None
+304,Female,51,Nurse,6,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
+305,Female,51,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
+306,Female,51,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
+307,Female,52,Accountant,6.5,7,45,7,Overweight,130/85,72,6000,Insomnia
+308,Female,52,Accountant,6.5,7,45,7,Overweight,130/85,72,6000,Insomnia
+309,Female,52,Accountant,6.6,7,45,7,Overweight,130/85,72,6000,Insomnia
+310,Female,52,Accountant,6.6,7,45,7,Overweight,130/85,72,6000,Insomnia
+311,Female,52,Accountant,6.6,7,45,7,Overweight,130/85,72,6000,Insomnia
+312,Female,52,Accountant,6.6,7,45,7,Overweight,130/85,72,6000,Insomnia
+313,Female,52,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None
+314,Female,52,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None
+315,Female,52,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None
+316,Female,53,Engineer,8.3,9,30,3,Normal,125/80,65,5000,Insomnia
+317,Female,53,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None
+318,Female,53,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None
+319,Female,53,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None
+320,Female,53,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None
+321,Female,53,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None
+322,Female,53,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None
+323,Female,53,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None
+324,Female,53,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None
+325,Female,53,Engineer,8.3,9,30,3,Normal,125/80,65,5000,None
+326,Female,53,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None
+327,Female,53,Engineer,8.3,9,30,3,Normal,125/80,65,5000,None
+328,Female,53,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None
+329,Female,53,Engineer,8.3,9,30,3,Normal,125/80,65,5000,None
+330,Female,53,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None
+331,Female,53,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None
+332,Female,53,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None
+333,Female,54,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None
+334,Female,54,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None
+335,Female,54,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None
+336,Female,54,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None
+337,Female,54,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None
+338,Female,54,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None
+339,Female,54,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None
+340,Female,55,Nurse,8.1,9,75,4,Overweight,140/95,72,5000,Sleep Apnea
+341,Female,55,Nurse,8.1,9,75,4,Overweight,140/95,72,5000,Sleep Apnea
+342,Female,56,Doctor,8.2,9,90,3,Normal Weight,118/75,65,10000,None
+343,Female,56,Doctor,8.2,9,90,3,Normal Weight,118/75,65,10000,None
+344,Female,57,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,None
+345,Female,57,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
+346,Female,57,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
+347,Female,57,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
+348,Female,57,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
+349,Female,57,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
+350,Female,57,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
+351,Female,57,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
+352,Female,57,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
+353,Female,58,Nurse,8,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
+354,Female,58,Nurse,8,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
+355,Female,58,Nurse,8,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
+356,Female,58,Nurse,8,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
+357,Female,58,Nurse,8,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
+358,Female,58,Nurse,8,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
+359,Female,59,Nurse,8,9,75,3,Overweight,140/95,68,7000,None
+360,Female,59,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,None
+361,Female,59,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
+362,Female,59,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
+363,Female,59,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
+364,Female,59,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
+365,Female,59,Nurse,8,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
+366,Female,59,Nurse,8,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
+367,Female,59,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
+368,Female,59,Nurse,8,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
+369,Female,59,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
+370,Female,59,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
+371,Female,59,Nurse,8,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
+372,Female,59,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
+373,Female,59,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
+374,Female,59,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
+375,Male,27,Software Engineer,6.1,6,40,6,Overweight,125/80,78,4300,None
+376,Female,29,Doctor,7.6,7,70,5,Normal,120/80,72,8500,None
+377,Male,30,Sales Representative,5.8,4,28,8,Obese,140/90,88,3100,Sleep Apnea
+378,Female,26,Teacher,6.4,6,50,6,Normal,118/79,74,6000,None
+379,Male,28,Software Engineer,5.9,5,35,7,Overweight,130/85,82,4100,Insomnia
+380,Female,31,Doctor,7.9,8,80,4,Normal,118/76,68,9000,None
+381,Male,27,Sales Representative,6,4,32,8,Obese,142/92,90,2900,Sleep Apnea
+382,Female,28,Teacher,6.7,6,55,6,Normal,119/78,75,6500,None
+383,Male,32,Software Engineer,5.6,5,30,7,Overweight,135/88,84,4200,Insomnia
+384,Male,30,Doctor,7.5,7,72,5,Normal,121/80,70,8600,None
+385,Female,29,Sales Representative,5.7,4,29,8,Obese,141/89,87,3000,Sleep Apnea
+386,Male,27,Teacher,6.2,6,48,6,Normal,120/79,76,5800,None
+387,Female,26,Software Engineer,5.8,5,33,7,Overweight,133/84,82,4000,Insomnia
+388,Male,31,Doctor,7.7,7,74,5,Normal,119/79,71,8200,None
+389,Female,28,Sales Representative,5.9,4,31,8,Obese,140/90,86,3100,Sleep Apnea
+390,Male,29,Teacher,6.3,6,44,6,Normal,118/78,75,6200,None
+391,Female,27,Software Engineer,5.7,5,36,7,Overweight,132/85,80,3900,Insomnia
+392,Male,30,Doctor,7.6,7,73,5,Normal,120/80,72,8700,None
+393,Female,26,Sales Representative,5.8,4,28,8,Obese,139/91,87,2950,Sleep Apnea
+394,Male,28,Teacher,6.4,6,47,6,Normal,119/79,74,6000,None
+395,Female,27,Software Engineer,5.9,5,38,7,Overweight,131/84,81,4200,Insomnia
+396,Male,29,Doctor,7.8,7,76,5,Normal,122/81,69,8900,None
+397,Female,30,Sales Representative,5.6,4,27,8,Obese,140/90,88,2800,Sleep Apnea
+398,Male,31,Teacher,6.1,6,45,6,Normal,118/77,73,5700,None
+399,Female,28,Software Engineer,5.7,5,34,7,Overweight,134/86,82,4050,Insomnia
+400,Male,30,Doctor,7.5,7,70,5,Normal,121/80,70,8400,None
+401,Female,26,Sales Representative,5.9,4,30,8,Obese,142/92,89,3000,Sleep Apnea
+402,Male,27,Teacher,6.2,6,49,6,Normal,119/78,75,6300,None
+403,Female,29,Software Engineer,5.8,5,33,7,Overweight,132/85,81,4100,Insomnia
+404,Male,31,Doctor,7.7,7,75,5,Normal,120/78,71,8650,None
+405,Female,28,Sales Representative,5.7,4,29,8,Obese,139/90,86,3050,Sleep Apnea
+406,Male,30,Teacher,6.3,6,46,6,Normal,118/78,74,6400,None
+407,Female,27,Software Engineer,5.9,5,37,7,Overweight,133/84,80,4150,Insomnia
+408,Male,28,Doctor,7.6,7,71,5,Normal,121/79,70,8800,None
+409,Female,26,Sales Representative,5.8,4,30,8,Obese,140/91,88,2900,Sleep Apnea
+410,Male,29,Teacher,6.5,6,48,6,Normal,119/77,75,6500,None
+411,Female,28,Software Engineer,5.7,5,35,7,Overweight,134/85,82,3950,Insomnia
+412,Male,30,Doctor,7.8,7,73,5,Normal,122/80,69,8600,None
+413,Female,27,Sales Representative,5.6,4,28,8,Obese,141/90,87,2850,Sleep Apnea
+414,Male,32,Teacher,6.2,6,46,6,Normal,118/78,74,5900,None
+415,Female,29,Software Engineer,5.8,5,36,7,Overweight,133/85,81,4250,Insomnia
+416,Male,31,Doctor,7.7,7,76,5,Normal,120/79,71,8800,None
+417,Female,30,Sales Representative,5.9,4,29,8,Obese,140/92,89,3150,Sleep Apnea
+418,Male,27,Teacher,6.3,6,47,6,Normal,119/77,75,6100,None
+419,Female,28,Software Engineer,5.7,5,34,7,Overweight,132/84,80,4050,Insomnia
+420,Male,30,Doctor,7.6,7,74,5,Normal,121/80,70,8750,None
+421,Female,26,Sales Representative,5.8,4,30,8,Obese,139/90,87,3000,Sleep Apnea
+422,Male,29,Teacher,6.4,6,45,6,Normal,118/76,73,5800,None
+423,Female,27,Software Engineer,5.9,5,33,7,Overweight,133/84,81,4200,Insomnia
+424,Male,31,Doctor,7.8,7,76,5,Normal,122/81,70,9000,None
+425,Male,30,Software Engineer,6.2,6,50,6,Overweight,132/85,78,5200,Insomnia
+426,Female,27,Teacher,7.1,7,60,5,Normal,118/76,72,9000,None
+427,Male,32,Doctor,5.8,4,30,7,Obese,140/92,88,3100,Sleep Apnea
+428,Female,29,Nurse,6.5,6,55,6,Overweight,128/84,75,6400,Insomnia
+429,Male,31,Sales Representative,5.9,5,35,7,Obese,138/90,82,3600,Sleep Apnea
+430,Female,26,Accountant,7.4,7,70,4,Normal,115/74,68,10500,None
+431,Male,28,Engineer,6,5,40,6,Overweight,130/86,80,4800,Insomnia
+432,Female,33,Doctor,6.8,6,65,5,Normal,119/78,73,8700,None
+433,Male,29,Teacher,5.7,4,25,8,Obese,142/94,90,2900,Sleep Apnea
+434,Female,30,Software Engineer,7.2,7,68,5,Normal,117/75,69,9400,None
+435,Male,34,Manager,5.6,4,20,8,Obese,145/95,92,2500,Sleep Apnea
+436,Female,28,Designer,6.9,6,58,5,Normal,120/80,71,8200,None
+437,Male,27,Developer,6.1,5,45,6,Overweight,132/88,79,5100,Insomnia
+438,Female,31,Teacher,7.5,7,72,4,Normal,116/73,67,11000,None
+439,Male,26,Driver,5.5,3,20,8,Obese,148/96,95,2300,Sleep Apnea
+440,Female,29,Nurse,6.7,6,60,5,Normal,121/79,72,8800,None
+441,Male,33,Engineer,6,5,38,7,Overweight,134/87,83,4500,Insomnia
+442,Female,27,Doctor,7.3,7,75,4,Normal,114/72,66,11200,None
+443,Male,30,Sales Representative,5.8,4,28,8,Obese,139/91,87,3400,Sleep Apnea
+444,Female,32,Accountant,7,6,62,5,Overweight,125/82,74,7600,None
+445,Male,29,Software Engineer,6.3,6,48,6,Overweight,131/84,79,5400,Insomnia
+446,Female,30,Teacher,7.2,7,65,5,Normal,118/76,71,9600,None
+447,Male,35,Doctor,5.7,4,28,8,Obese,142/93,89,3000,Sleep Apnea
+448,Female,28,Nurse,6.6,6,58,6,Overweight,127/82,74,6700,Insomnia
+449,Male,31,Engineer,5.9,5,33,7,Obese,138/90,84,3700,Sleep Apnea
+450,Female,26,Accountant,7.5,7,75,4,Normal,115/74,68,10800,None
+451,Male,30,Developer,6.1,5,42,6,Overweight,133/87,81,5000,Insomnia
+452,Female,34,Designer,6.8,6,63,5,Normal,119/78,73,8400,None
+453,Male,28,Teacher,5.6,4,22,8,Obese,144/94,91,2800,Sleep Apnea
+454,Female,29,Software Engineer,7.3,7,70,5,Normal,117/75,69,9800,None
+455,Male,32,Manager,5.5,4,18,8,Obese,146/96,93,2400,Sleep Apnea
+456,Female,27,Doctor,6.9,6,60,5,Normal,121/79,72,8600,None
+457,Male,30,Developer,6,5,40,6,Overweight,130/85,80,4700,Insomnia
+458,Female,33,Teacher,7.6,7,74,4,Normal,116/73,67,11500,None
+459,Male,26,Driver,5.4,3,18,9,Obese,149/97,96,2100,Sleep Apnea
+460,Female,29,Nurse,6.8,6,62,5,Normal,120/80,71,8900,None
+461,Male,34,Engineer,6.1,5,36,7,Overweight,135/88,84,4600,Insomnia
+462,Female,28,Doctor,7.4,7,76,4,Normal,114/72,66,11300,None
+463,Male,31,Sales Representative,5.7,4,26,8,Obese,140/92,88,3300,Sleep Apnea
+464,Female,30,Accountant,7.1,6,64,5,Overweight,126/82,75,7800,None
+465,Male,29,Engineer,6.2,5,44,6,Overweight,132/86,82,5200,Insomnia
+466,Female,27,Teacher,7.7,7,78,4,Normal,118/74,69,11000,None
+467,Male,33,Doctor,5.8,4,29,8,Obese,143/94,90,2900,Sleep Apnea
+468,Female,28,Nurse,6.5,6,57,6,Overweight,128/83,76,6500,Insomnia
+469,Male,30,Software Engineer,5.9,5,35,7,Overweight,136/89,83,4100,Insomnia
+470,Female,32,Designer,7.4,7,72,5,Normal,117/75,70,10200,None
+471,Male,34,Driver,5.3,3,16,9,Obese,150/98,98,1800,Sleep Apnea
+472,Female,29,Doctor,7,6,66,5,Normal,121/79,72,8700,None
+473,Male,28,Teacher,5.5,4,21,8,Obese,145/95,92,2600,Sleep Apnea
+474,Female,31,Nurse,6.9,6,61,5,Normal,120/78,71,9000,None
+475,Male,30,Developer,6,5,38,6,Overweight,134/87,80,4800,Insomnia
+476,Female,26,Accountant,7.6,7,76,4,Normal,116/73,67,11800,None
+477,Male,36,Engineer,5.6,4,24,8,Obese,147/97,95,2300,Sleep Apnea
+478,Female,29,Software Engineer,7.2,7,69,5,Normal,118/76,72,9700,None
+479,Male,31,Manager,5.7,4,27,8,Obese,141/93,89,3100,Sleep Apnea
+480,Female,33,Teacher,7.5,7,73,4,Normal,115/74,68,11200,None
+481,Male,27,Doctor,6.3,6,49,6,Overweight,129/84,78,5600,Insomnia
+482,Female,30,Designer,7.1,7,68,5,Normal,119/77,70,9500,None
+483,Male,29,Sales Representative,5.6,4,23,8,Obese,142/94,87,2800,Sleep Apnea
+484,Female,28,Nurse,6.7,6,60,5,Overweight,125/81,73,8200,None
+485,Male,32,Engineer,6.2,5,41,6,Overweight,133/86,81,5100,Insomnia
+486,Female,29,Doctor,7.3,7,75,4,Normal,117/75,69,10000,None
+487,Male,30,Driver,5.4,3,19,9,Obese,151/99,97,1900,Sleep Apnea
+488,Female,27,Software Engineer,6.8,6,63,5,Normal,118/76,70,8800,None
+489,Male,35,Developer,6,5,39,6,Overweight,137/88,82,4500,Insomnia
+490,Female,31,Teacher,7.6,7,77,4,Normal,116/74,68,11600,None
+491,Male,28,Doctor,5.9,4,31,7,Overweight,135/90,84,3500,Insomnia
+492,Female,33,Accountant,7.2,7,71,4,Normal,115/73,66,10400,None
+493,Male,30,Engineer,5.7,4,25,8,Obese,143/95,90,2700,Sleep Apnea
+494,Female,29,Nurse,6.9,6,62,5,Normal,120/79,72,8900,None
+495,Male,31,Sales Representative,5.8,4,28,8,Obese,139/92,86,3200,Sleep Apnea
+496,Female,26,Doctor,7.4,7,74,4,Normal,114/72,65,10900,None
+497,Male,34,Developer,6.1,5,40,6,Overweight,132/85,79,4900,Insomnia
+498,Female,32,Teacher,7.3,7,72,4,Normal,118/76,71,10100,None
+499,Male,28,Engineer,5.6,4,22,8,Obese,146/96,94,2500,Sleep Apnea
+500,Female,30,Software Engineer,7,6,67,5,Normal,119/77,70,9400,None
+501,Male,29,Software Engineer,6,6,48,6,Overweight,134/85,80,5600,Insomnia
+502,Female,30,Doctor,7.7,8,82,4,Normal,116/74,66,11500,None
+503,Male,28,Sales Representative,5.8,4,26,8,Obese,145/95,89,2800,Sleep Apnea
+504,Female,32,Teacher,7.2,7,63,5,Normal,120/78,70,8900,None
+505,Male,33,Nurse,6.1,5,44,7,Overweight,137/87,82,5300,Insomnia
+506,Female,31,Engineer,7.5,8,75,4,Normal,118/76,67,10200,None
+507,Male,35,Manager,5.4,3,19,9,Obese,152/100,95,2200,Sleep Apnea
+508,Female,30,Software Engineer,6.6,6,51,6,Overweight,132/85,78,5900,Insomnia
+509,Male,34,Doctor,7.8,8,84,4,Normal,114/73,64,11900,None
+510,Female,29,Teacher,7.3,7,68,5,Normal,121/79,71,9000,None
+511,Male,32,Nurse,5.9,4,29,8,Obese,143/92,86,3200,Sleep Apnea
+512,Female,33,Engineer,7.6,8,79,4,Normal,117/75,68,11000,None
+513,Male,31,Sales Representative,5.7,4,25,8,Obese,147/96,90,3000,Sleep Apnea
+514,Female,30,Doctor,7.4,7,73,4,Normal,115/73,65,10700,None
+515,Male,29,Software Engineer,6.4,6,46,6,Overweight,135/86,81,5200,Insomnia
+516,Female,35,Teacher,7.7,8,80,4,Normal,116/74,66,11300,None
+517,Male,33,Nurse,5.8,4,31,8,Obese,149/97,92,2800,Sleep Apnea
+518,Female,28,Engineer,7.1,7,67,5,Normal,121/78,70,8800,None
+519,Male,30,Manager,5.6,3,18,9,Obese,154/102,98,2000,Sleep Apnea
+520,Female,32,Software Engineer,6.9,6,53,6,Overweight,131/84,77,6000,Insomnia
+521,Male,31,Doctor,7.5,8,78,4,Normal,118/76,68,10800,None
+522,Female,29,Teacher,7,7,61,5,Normal,120/79,72,8600,None
+523,Male,36,Nurse,5.5,3,22,9,Obese,152/100,96,2400,Sleep Apnea
+524,Female,33,Engineer,7.4,8,72,4,Normal,117/75,67,10200,None
+525,Male,32,Sales Representative,5.8,4,27,8,Obese,145/96,88,3100,Sleep Apnea
+526,Female,34,Doctor,7.8,8,81,4,Normal,115/74,62,11600,None
+527,Male,28,Software Engineer,6.1,5,44,7,Overweight,136/87,83,4800,Insomnia
+528,Female,30,Teacher,7.2,7,65,5,Normal,120/78,71,8900,None
+529,Male,33,Nurse,5.7,4,30,8,Obese,147/95,91,3000,Sleep Apnea
+530,Female,29,Engineer,7.3,7,70,4,Normal,118/76,68,9800,None
+531,Male,34,Manager,5.3,3,20,9,Obese,155/101,97,2100,Sleep Apnea
+532,Female,32,Software Engineer,6.7,6,55,6,Overweight,132/85,79,5700,Insomnia
+533,Male,31,Doctor,7.6,8,77,4,Normal,114/73,63,10900,None
+534,Female,28,Teacher,7.1,7,64,5,Normal,121/79,70,8500,None
+535,Male,36,Nurse,5.6,3,23,9,Obese,151/99,95,2500,Sleep Apnea
+536,Female,33,Engineer,7.5,8,74,4,Normal,119/77,69,10500,None
+537,Male,30,Sales Representative,5.9,4,26,8,Obese,146/95,88,3200,Sleep Apnea
+538,Female,31,Doctor,7.4,8,80,4,Normal,117/74,65,11200,None
+539,Male,29,Software Engineer,6.3,5,45,7,Overweight,137/87,81,5000,Insomnia
+540,Female,34,Teacher,7.6,8,79,4,Normal,115/73,62,11000,None
+541,Male,33,Nurse,5.7,3,24,9,Obese,150/98,94,2700,Sleep Apnea
+542,Female,30,Engineer,7.2,7,69,5,Normal,120/78,70,9200,None
+543,Male,32,Manager,5.5,3,18,9,Obese,153/100,97,2200,Sleep Apnea
+544,Female,29,Software Engineer,6.8,6,54,6,Overweight,133/85,79,6200,Insomnia
+545,Male,31,Doctor,7.3,7,75,4,Normal,116/74,66,10400,None
+546,Female,28,Teacher,7,7,63,5,Normal,121/79,71,8600,None
+547,Male,34,Nurse,5.6,3,22,9,Obese,149/97,92,2600,Sleep Apnea
+548,Female,33,Engineer,7.4,8,73,4,Normal,119/76,68,9900,None
+549,Male,30,Sales Representative,5.8,4,27,8,Obese,144/95,87,3000,Sleep Apnea
+550,Female,32,Doctor,7.7,8,80,4,Normal,117/75,65,11300,None
+550,Male,29,Doctor,7.6,7,72,5,Normal,120/80,72,9000,None
+551,Female,28,Teacher,6.1,6,44,6,Overweight,129/84,78,5200,Insomnia
+552,Male,27,Software Engineer,6,6,40,6,Overweight,128/82,76,4800,None
+553,Male,29,Doctor,7.7,7,74,5,Normal,122/80,71,9100,None
+554,Female,30,Sales Representative,5.8,4,32,8,Obese,141/91,86,3100,Sleep Apnea
+555,Male,28,Teacher,6.3,6,45,7,Obese,139/90,83,3600,Insomnia
+556,Male,27,Software Engineer,6.2,6,42,6,Overweight,127/83,79,5000,None
+557,Female,29,Doctor,7.9,8,76,5,Normal,119/79,69,8200,None
+558,Male,30,Sales Representative,5.7,4,31,8,Obese,142/92,87,2900,Sleep Apnea
+559,Male,28,Teacher,6.4,6,47,7,Obese,138/90,82,3500,Insomnia
+560,Female,27,Software Engineer,6.1,6,43,6,Overweight,126/84,80,4500,None
+561,Male,29,Doctor,7.8,7,75,5,Normal,121/80,70,8600,None
+562,Male,27,Teacher,6.2,6,46,7,Obese,140/90,84,3300,Insomnia
+563,Female,28,Sales Representative,5.9,4,30,8,Obese,143/93,88,3000,Sleep Apnea
+564,Male,28,Software Engineer,6,6,41,6,Overweight,128/82,78,4700,None
+565,Male,29,Doctor,7.7,7,73,5,Normal,122/78,72,8700,None
+566,Female,27,Teacher,6.3,6,48,7,Obese,139/91,85,3400,Insomnia
+567,Male,30,Sales Representative,5.8,4,30,8,Obese,144/94,89,3100,Sleep Apnea
+568,Male,28,Software Engineer,6.1,6,43,6,Overweight,127/83,77,4900,None
+569,Female,29,Doctor,7.9,8,77,5,Normal,118/78,68,8000,None
+570,Male,29,Teacher,6.4,6,46,7,Obese,140/92,84,3200,Insomnia
+571,Male,27,Sales Representative,5.7,4,33,8,Obese,145/95,90,2800,Sleep Apnea
+572,Female,28,Software Engineer,6,6,42,6,Overweight,129/84,79,4600,None
+573,Male,29,Doctor,7.8,7,74,5,Normal,120/80,70,8900,None
+574,Female,27,Teacher,6.3,6,49,7,Obese,138/90,82,3500,Insomnia
+575,Male,28,Sales Representative,5.9,4,31,8,Obese,142/92,88,3000,Sleep Apnea
+576,Male,27,Software Engineer,6.2,6,44,6,Overweight,126/83,76,4800,None
+577,Female,29,Doctor,7.7,7,76,5,Normal,119/79,69,8300,None
+578,Male,29,Teacher,6.5,6,47,7,Obese,139/91,83,3300,Insomnia
+579,Female,30,Sales Representative,5.8,4,30,8,Obese,143/94,90,2900,Sleep Apnea
+580,Male,28,Software Engineer,6.1,6,42,6,Overweight,128/82,78,4700,None
+581,Male,29,Doctor,7.8,7,75,5,Normal,121/80,71,8400,None
+582,Female,27,Teacher,6.4,6,46,7,Obese,140/90,84,3600,Insomnia
+583,Male,28,Sales Representative,5.9,4,33,8,Obese,145/95,88,3100,Sleep Apnea
+584,Male,27,Software Engineer,6,6,41,6,Overweight,127/84,77,4600,None
+585,Female,29,Doctor,7.9,8,77,5,Normal,118/78,67,8100,None
+586,Male,29,Teacher,6.3,6,48,7,Obese,139/92,82,3500,Insomnia
+587,Female,30,Sales Representative,5.7,4,30,8,Obese,144/94,89,3000,Sleep Apnea
+588,Male,28,Software Engineer,6.2,6,43,6,Overweight,129/83,78,4500,None
+589,Male,29,Doctor,7.8,7,73,5,Normal,120/80,70,9000,None
+590,Female,27,Teacher,6.1,6,45,7,Obese,138/90,81,3400,Insomnia
+591,Male,30,Sales Representative,5.8,4,32,8,Obese,143/93,90,2800,Sleep Apnea
+592,Female,28,Software Engineer,6.2,6,44,6,Overweight,128/84,79,4700,None
+593,Male,29,Doctor,7.7,7,74,5,Normal,121/79,72,8800,None
+594,Female,29,Teacher,6.3,6,47,7,Obese,140/91,85,3300,Insomnia
+595,Male,28,Sales Representative,5.9,4,31,8,Obese,142/92,87,3000,Sleep Apnea
+596,Female,27,Software Engineer,6,6,43,6,Overweight,127/82,76,4800,None
+597,Male,30,Doctor,7.8,8,76,5,Normal,118/79,68,8300,None
+598,Male,27,Teacher,6.4,6,46,7,Obese,139/90,83,3500,Insomnia
+599,Female,29,Sales Representative,5.8,4,30,8,Obese,144/94,89,2900,Sleep Apnea
+600,Male,28,Software Engineer,6.1,6,44,6,Overweight,129/84,78,4600,None
+601,Male,29,Doctor,7.7,7,73,5,Normal,121/80,71,8800,None
+602,Female,27,Teacher,6.2,6,46,7,Obese,138/90,82,3400,Insomnia
+603,Male,28,Sales Representative,5.8,4,31,8,Obese,143/92,89,3000,Sleep Apnea
+604,Male,27,Software Engineer,6.1,6,44,6,Overweight,128/83,77,4700,None
+605,Female,29,Doctor,7.9,8,78,5,Normal,119/79,68,8200,None
+606,Male,29,Teacher,6.4,6,47,7,Obese,139/91,84,3300,Insomnia
+607,Female,30,Sales Representative,5.7,4,30,8,Obese,144/94,90,2900,Sleep Apnea
+608,Male,28,Software Engineer,6.1,6,43,6,Overweight,129/82,79,4500,None
+609,Male,29,Doctor,7.8,7,75,5,Normal,122/80,70,8600,None
+610,Female,27,Teacher,6.3,6,48,7,Obese,140/90,82,3500,Insomnia
+611,Male,28,Sales Representative,5.9,4,32,8,Obese,145/95,88,3100,Sleep Apnea
+612,Female,27,Software Engineer,6,6,42,6,Overweight,127/84,78,4600,None
+613,Male,30,Doctor,7.7,7,76,5,Normal,120/79,71,8700,None
+614,Female,29,Teacher,6.3,6,46,7,Obese,138/91,83,3400,Insomnia
+615,Male,28,Sales Representative,5.8,4,33,8,Obese,143/93,90,3000,Sleep Apnea
+616,Male,27,Software Engineer,6.1,6,41,6,Overweight,126/82,75,4400,None
+617,Female,28,Doctor,7.9,8,77,5,Normal,118/78,67,8300,None
+618,Male,29,Teacher,6.5,6,47,7,Obese,140/92,84,3600,Insomnia
+619,Female,30,Sales Representative,5.7,4,31,8,Obese,144/94,89,2800,Sleep Apnea
+620,Male,28,Software Engineer,6.2,6,44,6,Overweight,128/83,77,4700,None
+621,Male,30,Doctor,7.8,7,75,5,Normal,121/80,72,9000,None
+622,Female,27,Teacher,6.2,6,49,7,Obese,139/91,85,3500,Insomnia
+623,Male,28,Sales Representative,5.9,4,30,8,Obese,142/92,88,3100,Sleep Apnea
+624,Female,27,Software Engineer,6.1,6,43,6,Overweight,127/84,78,4500,None
+625,Male,29,Doctor,7.7,7,74,5,Normal,120/79,70,8500,None
+626,Female,28,Teacher,6.3,6,47,7,Obese,140/90,84,3600,Insomnia
+627,Male,30,Sales Representative,5.8,4,32,8,Obese,145/95,90,3000,Sleep Apnea
+628,Male,28,Software Engineer,6.1,6,42,6,Overweight,128/83,79,4600,None
+629,Female,29,Doctor,7.9,8,76,5,Normal,119/78,69,8200,None
+630,Male,29,Teacher,6.4,6,46,7,Obese,138/92,82,3400,Insomnia
+631,Female,30,Sales Representative,5.7,4,30,8,Obese,143/94,88,2800,Sleep Apnea
+632,Male,28,Software Engineer,6.2,6,44,6,Overweight,129/84,77,4700,None
+633,Male,29,Doctor,7.8,7,73,5,Normal,120/80,71,8800,None
+634,Female,27,Teacher,6.3,6,48,7,Obese,139/90,84,3300,Insomnia
+635,Male,28,Sales Representative,5.9,4,32,8,Obese,142/93,89,3000,Sleep Apnea
+636,Female,27,Software Engineer,6,6,41,6,Overweight,128/82,76,4400,None
+637,Male,30,Doctor,7.9,8,77,5,Normal,118/79,68,8400,None
+638,Female,29,Teacher,6.4,6,47,7,Obese,140/91,83,3500,Insomnia
+639,Male,30,Sales Representative,5.7,4,31,8,Obese,145/94,90,2800,Sleep Apnea
+640,Female,28,Software Engineer,6.2,6,42,6,Overweight,127/83,79,4600,None
+641,Male,29,Doctor,7.7,7,76,5,Normal,121/80,72,8600,None
+642,Female,27,Teacher,6.3,6,46,7,Obese,138/90,82,3400,Insomnia
+643,Male,28,Sales Representative,5.8,4,30,8,Obese,143/93,88,3100,Sleep Apnea
+644,Female,27,Software Engineer,6.1,6,44,6,Overweight,128/84,78,4700,None
+645,Male,29,Doctor,7.8,7,75,5,Normal,120/78,70,8800,None
+646,Female,29,Teacher,6.3,6,48,7,Obese,140/92,82,3500,Insomnia
+647,Male,30,Sales Representative,5.8,4,32,8,Obese,144/94,90,2900,Sleep Apnea
+648,Male,28,Software Engineer,6,6,43,6,Overweight,127/82,77,4500,None
+649,Female,29,Doctor,7.9,8,77,5,Normal,119/79,69,8000,None
+650,Male,29,Teacher,6.4,6,47,7,Obese,139/90,84,3600,Insomnia
+651,Female,27,Sales Representative,5.7,4,31,8,Obese,145/94,89,3000,Sleep Apnea
+652,Male,28,Software Engineer,6.1,6,44,6,Overweight,128/83,78,4650,None
+653,Female,29,Doctor,7.9,8,78,5,Normal,120/79,70,8900,None
+654,Male,29,Teacher,6.3,6,47,7,Obese,140/92,83,3450,Insomnia
+655,Male,28,Sales Representative,5.8,4,30,8,Obese,142/93,88,2950,Sleep Apnea
+656,Female,27,Software Engineer,6.2,6,42,6,Overweight,127/84,76,4550,None
+657,Male,30,Doctor,7.8,7,76,5,Normal,119/78,72,8800,None
+658,Female,27,Teacher,6.3,6,49,7,Obese,139/91,85,3550,Insomnia
+659,Male,30,Sales Representative,5.8,4,31,8,Obese,145/94,90,3000,Sleep Apnea
+660,Male,28,Software Engineer,6.1,6,43,6,Overweight,129/82,79,4700,None
+661,Female,28,Doctor,7.8,7,75,5,Normal,118/80,68,8600,None
+662,Male,29,Teacher,6.4,6,48,7,Obese,140/90,82,3300,Insomnia
+663,Female,30,Sales Representative,5.7,4,30,8,Obese,144/93,89,2900,Sleep Apnea
+664,Male,28,Software Engineer,6.2,6,45,6,Overweight,130/84,78,4650,None
+665,Male,29,Doctor,7.9,8,77,5,Normal,121/80,72,9000,None
+666,Female,27,Teacher,6.2,6,47,7,Obese,138/90,84,3400,Insomnia
+667,Male,28,Sales Representative,5.8,4,33,8,Obese,142/92,88,3050,Sleep Apnea
+668,Female,27,Software Engineer,6,6,41,6,Overweight,126/83,76,4500,None
+669,Male,30,Doctor,7.8,7,74,5,Normal,120/79,70,8950,None
+670,Female,29,Teacher,6.3,6,48,7,Obese,140/92,85,3550,Insomnia
+671,Male,30,Sales Representative,5.7,4,30,8,Obese,144/94,90,3100,Sleep Apnea
+672,Female,28,Software Engineer,6.3,6,42,6,Overweight,128/82,79,4600,None
+673,Male,29,Doctor,7.7,7,76,5,Normal,119/78,69,8700,None
+674,Female,27,Teacher,6.4,6,46,7,Obese,139/91,82,3450,Insomnia
+675,Male,28,Sales Representative,5.9,4,32,8,Obese,145/93,89,3000,Sleep Apnea
+676,Female,27,Software Engineer,6.2,6,44,6,Overweight,129/82,77,4550,None
+677,Male,30,Doctor,7.8,7,75,5,Normal,118/79,72,8800,None
+678,Female,29,Teacher,6.5,6,47,7,Obese,140/92,84,3500,Insomnia
+679,Male,30,Sales Representative,5.8,4,31,8,Obese,143/94,88,2900,Sleep Apnea
+680,Female,28,Software Engineer,6.1,6,43,6,Overweight,127/83,78,4700,None
+681,Male,29,Doctor,7.9,8,78,5,Normal,121/80,69,8600,None
+682,Female,27,Teacher,6.3,6,49,7,Obese,141/91,83,3600,Insomnia
+683,Male,28,Sales Representative,5.9,4,30,8,Obese,142/93,89,3050,Sleep Apnea
+684,Female,28,Software Engineer,6,6,41,6,Overweight,128/82,75,4400,None
+685,Male,30,Doctor,7.8,7,73,5,Normal,120/80,71,9000,None
+686,Female,29,Teacher,6.4,6,47,7,Obese,138/92,84,3500,Insomnia
+687,Male,30,Sales Representative,5.7,4,32,8,Obese,145/95,90,2950,Sleep Apnea
+688,Female,27,Software Engineer,6.2,6,43,6,Overweight,127/83,76,4600,None
+689,Male,29,Doctor,7.7,7,75,5,Normal,118/78,70,8800,None
+690,Female,27,Teacher,6.3,6,48,7,Obese,139/90,82,3400,Insomnia
+691,Male,28,Sales Representative,5.8,4,31,8,Obese,143/94,88,3100,Sleep Apnea
+692,Female,28,Software Engineer,6.1,6,42,6,Overweight,129/83,78,4500,None
+693,Male,30,Doctor,7.9,8,76,5,Normal,120/79,71,8700,None
+694,Female,29,Teacher,6.4,6,46,7,Obese,138/91,83,3360,Insomnia
+695,Male,30,Sales Representative,5.7,4,33,8,Obese,145/94,89,3000,Sleep Apnea
+696,Female,27,Software Engineer,6,6,41,6,Overweight,127/82,77,4450,None
+697,Male,29,Doctor,7.8,7,75,5,Normal,119/78,70,9000,None
+698,Female,29,Teacher,6.3,6,47,7,Obese,140/92,84,3500,Insomnia
+699,Male,30,Sales Representative,5.8,4,30,8,Obese,143/95,90,2900,Sleep Apnea
+700,Female,28,Software Engineer,6.2,6,43,6,Overweight,128/84,78,4700,None
+701,Female,29,Teacher,7.2,7,80,4,Normal,118/76,72,8300,None
+702,Male,44,Engineer,6,5,55,7,Overweight,135/89,80,6100,Sleep Apnea
+703,Female,33,Nurse,6.7,6,70,5,Normal,120/77,73,7600,Insomnia
+704,Male,26,Software Engineer,7.5,8,65,3,Normal,123/81,70,9000,None
+705,Female,38,Doctor,6.4,6,50,6,Overweight,129/84,76,6900,Insomnia
+706,Male,52,Driver,5.8,5,40,8,Obese,142/91,83,5200,Sleep Apnea
+707,Female,24,Student,7.9,8,95,3,Normal,115/73,67,9400,None
+708,Male,31,Business,6.3,6,45,7,Overweight,134/87,79,6500,Sleep Apnea
+709,Female,42,Lawyer,6.1,6,50,7,Overweight,132/85,78,6300,Insomnia
+710,Male,35,Engineer,6.9,7,75,5,Normal,121/79,74,7800,None
+711,Female,28,Accountant,7,7,60,4,Normal,119/76,71,8200,None
+712,Male,47,Business,6,5,55,8,Overweight,136/88,81,6000,Sleep Apnea
+713,Female,22,Student,8,8,100,2,Normal,114/70,66,9600,None
+714,Male,39,Teacher,6.2,6,50,7,Overweight,133/86,77,6500,Insomnia
+715,Female,30,Nurse,6.6,6,65,6,Normal,118/75,70,7700,None
+716,Male,45,Doctor,6,6,55,7,Overweight,131/84,79,6300,Sleep Apnea
+717,Female,27,Software Engineer,7.4,8,68,3,Normal,120/77,69,9100,None
+718,Male,53,Driver,5.7,5,38,8,Obese,143/92,84,5100,Sleep Apnea
+719,Female,34,Lawyer,6.5,6,55,6,Overweight,130/83,76,7200,Insomnia
+720,Male,29,Teacher,7.1,7,80,4,Normal,118/74,73,8400,None
+721,Female,41,Engineer,6.3,6,65,6,Overweight,132/86,78,7000,Insomnia
+722,Male,25,Student,7.8,8,90,3,Normal,116/72,68,9300,None
+723,Female,37,Doctor,6.4,6,50,6,Overweight,128/82,75,6900,Insomnia
+724,Male,48,Business,6,5,45,8,Overweight,137/89,81,6200,Sleep Apnea
+725,Female,26,Nurse,6.8,7,70,5,Normal,119/76,72,7800,None
+726,Male,36,Software Engineer,7.2,7,60,4,Normal,122/80,73,8500,None
+727,Female,39,Lawyer,6.1,6,55,7,Overweight,133/87,79,6400,Sleep Apnea
+728,Male,43,Engineer,6.2,6,60,7,Overweight,131/85,77,6900,Insomnia
+729,Female,23,Student,7.9,8,95,3,Normal,114/71,67,9500,None
+730,Male,50,Driver,5.9,5,40,8,Obese,141/90,82,5300,Sleep Apnea
+731,Female,32,Accountant,6.7,6,65,5,Overweight,127/83,74,7500,Insomnia
+732,Male,28,Teacher,7.3,7,75,4,Normal,119/77,72,8200,None
+733,Female,45,Doctor,6,6,50,7,Overweight,134/86,78,6500,Sleep Apnea
+734,Male,34,Software Engineer,7.4,8,68,3,Normal,121/78,70,9000,None
+735,Female,38,Nurse,6.5,6,60,6,Overweight,129/84,76,7100,Insomnia
+736,Male,46,Business,6.1,6,50,7,Overweight,136/88,80,6600,Sleep Apnea
+737,Female,21,Student,8.1,8,105,2,Normal,113/70,65,9700,None
+738,Male,40,Engineer,6.4,6,55,6,Overweight,130/83,77,7000,Insomnia
+739,Female,31,Lawyer,6.6,7,60,5,Normal,118/76,72,7800,None
+740,Male,27,Teacher,7.2,7,75,4,Normal,120/78,73,8300,None
+741,Female,36,Doctor,6.3,6,55,6,Overweight,127/81,74,6900,Insomnia
+742,Male,49,Driver,5.8,5,40,8,Obese,142/91,82,5200,Sleep Apnea
+743,Female,29,Nurse,6.9,7,70,5,Normal,118/75,71,7900,None
+744,Male,33,Software Engineer,7.3,8,65,3,Normal,122/80,72,8600,None
+745,Female,41,Accountant,6.2,6,55,6,Overweight,131/84,77,6900,Insomnia
+746,Male,37,Teacher,6.7,7,65,5,Normal,119/77,74,7700,None
+747,Female,28,Student,7.9,8,95,3,Normal,115/72,67,9400,None
+748,Male,55,Business,5.9,5,45,8,Overweight,138/89,82,6000,Sleep Apnea
+749,Female,34,Doctor,6.4,6,55,6,Overweight,128/82,75,7000,Insomnia
+750,Male,30,Engineer,7.1,7,70,4,Normal,121/80,73,8500,None
+751,Female,39,Lawyer,6.1,6,50,7,Overweight,132/85,78,6400,Sleep Apnea
+752,Male,43,Engineer,6.3,6,55,6,Overweight,130/83,77,6900,Insomnia
+753,Female,24,Student,7.8,8,100,3,Normal,114/71,66,9500,None
+754,Male,51,Driver,5.7,5,40,8,Obese,143/92,84,5200,Sleep Apnea
+755,Female,35,Nurse,6.6,6,65,6,Normal,118/76,72,7700,None
+756,Male,28,Software Engineer,7.4,8,65,3,Normal,123/81,71,8900,None
+757,Female,40,Accountant,6.3,6,55,6,Overweight,130/84,77,7000,Insomnia
+758,Male,37,Teacher,6.8,7,70,5,Normal,119/77,74,7800,None
+759,Female,29,Doctor,6.5,6,60,6,Overweight,127/82,75,7200,Insomnia
+760,Male,53,Business,6,5,50,8,Overweight,137/89,81,6200,Sleep Apnea
+761,Female,26,Nurse,6.8,7,70,5,Normal,119/76,72,7800,None
+762,Male,34,Engineer,7.2,7,75,4,Normal,122/79,73,8400,None
+763,Female,32,Lawyer,6.4,6,55,6,Overweight,129/83,76,7100,Insomnia
+764,Male,25,Student,8,8,95,3,Normal,115/72,68,9600,None
+765,Female,38,Doctor,6.3,6,55,6,Overweight,128/82,74,6900,Insomnia
+766,Male,50,Driver,5.9,5,40,8,Obese,141/90,82,5300,Sleep Apnea
+767,Female,31,Teacher,7,7,70,4,Normal,118/75,72,8100,None
+768,Male,44,Business,6,5,50,8,Overweight,136/88,80,6200,Sleep Apnea
+769,Female,27,Nurse,6.7,6,65,5,Normal,118/75,71,7700,None
+770,Male,34,Software Engineer,7.3,8,68,3,Normal,121/78,70,8800,None
+771,Female,42,Lawyer,6.2,6,50,6,Overweight,132/85,77,6500,Insomnia
+772,Male,29,Engineer,7.1,7,75,4,Normal,120/78,73,8400,None
+773,Female,23,Student,8.1,8,100,2,Normal,113/70,65,9800,None
+774,Male,46,Teacher,6.4,6,60,6,Overweight,130/83,77,6900,Insomnia
+775,Female,36,Doctor,6.3,6,55,6,Overweight,128/82,74,7000,Insomnia
+776,Male,54,Driver,5.8,5,40,8,Obese,142/92,83,5200,Sleep Apnea
+777,Female,33,Nurse,6.7,7,70,5,Normal,118/76,72,7800,None
+778,Male,28,Software Engineer,7.4,8,65,3,Normal,123/81,71,8900,None
+779,Female,30,Accountant,6.6,6,60,6,Normal,118/75,72,7400,None
+780,Male,49,Business,6.1,6,55,7,Overweight,135/87,79,6300,Sleep Apnea
+781,Female,25,Student,7.9,8,95,3,Normal,114/72,67,9600,None
+782,Male,41,Engineer,6.3,6,60,7,Overweight,132/85,78,7000,Insomnia
+783,Female,39,Lawyer,6.2,6,55,6,Overweight,131/84,77,6700,Insomnia
+784,Male,27,Teacher,7.2,7,75,4,Normal,119/77,72,8300,None
+785,Female,37,Doctor,6.4,6,50,6,Overweight,128/82,75,7000,Insomnia
+786,Male,52,Driver,5.9,5,40,8,Obese,141/91,82,5300,Sleep Apnea
+787,Female,31,Nurse,6.8,7,70,5,Normal,118/75,71,7800,None
+788,Male,33,Software Engineer,7.3,8,65,3,Normal,122/80,72,8600,None
+789,Female,28,Accountant,6.7,6,60,5,Normal,119/76,71,7500,None
+790,Male,45,Business,6,5,50,7,Overweight,136/88,80,6100,Sleep Apnea
+791,Female,24,Student,7.9,8,95,3,Normal,115/72,67,9400,None
+792,Male,40,Engineer,6.4,6,55,6,Overweight,130/83,77,6900,Insomnia
+793,Female,32,Lawyer,6.6,6,55,6,Overweight,129/83,76,7000,Insomnia
+794,Male,29,Teacher,7.1,7,75,4,Normal,118/76,73,8200,None
+795,Female,37,Doctor,6.4,6,50,6,Overweight,128/82,75,6900,Insomnia
+796,Male,51,Driver,5.8,5,40,8,Obese,142/92,83,5200,Sleep Apnea
+797,Female,33,Nurse,6.7,7,70,5,Normal,119/76,72,7700,None
+798,Male,28,Software Engineer,7.4,8,65,3,Normal,121/78,71,8800,None
+799,Female,38,Accountant,6.5,6,55,6,Overweight,130/84,77,7100,Insomnia
+800,Male,46,Business,6.1,6,50,7,Overweight,135/87,79,6500,Sleep Apnea
+801,Male,28,Doctor,7.6,7,72,6,Normal,122/80,72,9000,None
+802,Female,30,Software Engineer,6.4,6,55,7,Overweight,130/86,82,6200,Insomnia
+803,Male,31,Teacher,6.9,6,48,6,Obese,138/88,84,5100,Insomnia
+804,Female,27,Nurse,6.2,5,45,7,Normal,124/82,78,6800,Sleep Apnea
+805,Male,33,Sales Representative,5.8,4,35,8,Obese,142/90,86,3200,Sleep Apnea
+806,Female,32,Doctor,7.5,7,70,5,Normal,120/78,72,8500,None
+807,Male,29,Software Engineer,6.1,6,40,6,Overweight,134/85,80,5000,Insomnia
+808,Female,26,Teacher,7.2,7,60,5,Normal,118/76,72,9500,None
+809,Male,28,Nurse,6,5,42,7,Obese,139/88,82,4500,Insomnia
+810,Female,31,Sales Representative,5.7,4,38,8,Obese,144/92,88,3100,Sleep Apnea
+811,Male,27,Doctor,7.7,7,75,5,Normal,119/79,70,9800,None
+812,Female,34,Teacher,6.8,6,53,6,Overweight,132/84,79,5600,Insomnia
+813,Male,30,Software Engineer,6.3,6,43,7,Overweight,136/87,83,5200,Insomnia
+814,Female,29,Nurse,6.1,5,48,7,Normal,125/80,76,7000,Sleep Apnea
+815,Male,32,Sales Representative,5.8,4,30,8,Obese,146/93,89,2800,Sleep Apnea
+816,Female,28,Doctor,7.4,7,72,5,Normal,118/78,71,8900,None
+817,Male,27,Teacher,7,6,55,6,Overweight,131/83,78,5400,Insomnia
+818,Female,33,Software Engineer,6.2,5,40,7,Obese,139/88,85,4700,Insomnia
+819,Male,29,Nurse,6.3,6,52,6,Normal,126/81,74,7600,None
+820,Female,31,Sales Representative,5.6,4,35,8,Obese,145/92,87,3000,Sleep Apnea
+821,Male,30,Doctor,7.8,7,78,5,Normal,117/76,69,10000,None
+822,Female,27,Teacher,6.7,6,50,6,Overweight,133/85,81,5900,Insomnia
+823,Male,28,Software Engineer,6,5,42,7,Obese,138/89,83,4900,Insomnia
+824,Female,29,Nurse,6.3,6,55,6,Normal,124/80,75,7200,None
+825,Male,32,Sales Representative,5.7,4,33,8,Obese,147/94,90,2600,Sleep Apnea
+826,Female,30,Doctor,7.6,7,74,5,Normal,119/79,73,9300,None
+827,Male,31,Teacher,6.9,6,52,6,Overweight,135/86,82,5500,Insomnia
+828,Female,26,Software Engineer,6.1,5,45,7,Obese,140/90,86,4600,Insomnia
+829,Male,27,Nurse,6.4,6,50,6,Normal,127/82,76,7400,None
+830,Female,29,Sales Representative,5.6,4,36,8,Obese,146/93,89,3100,Sleep Apnea
+831,Male,30,Doctor,7.7,7,77,5,Normal,118/78,70,9600,None
+832,Female,33,Teacher,6.8,6,51,6,Overweight,134/86,80,5800,Insomnia
+833,Male,28,Software Engineer,6.2,5,43,7,Obese,137/88,84,5100,Insomnia
+834,Female,31,Nurse,6,5,46,7,Normal,125/81,77,6900,Sleep Apnea
+835,Male,29,Sales Representative,5.8,4,32,8,Obese,145/92,88,2700,Sleep Apnea
+836,Female,27,Doctor,7.5,7,73,5,Normal,120/77,72,9000,None
+837,Male,32,Teacher,6.7,6,54,6,Overweight,132/85,79,5300,Insomnia
+838,Female,28,Software Engineer,6.3,6,41,7,Obese,139/87,85,4800,Insomnia
+839,Male,30,Nurse,6.5,6,53,6,Normal,128/83,75,7600,None
+840,Female,33,Sales Representative,5.7,4,34,8,Obese,147/94,90,2900,Sleep Apnea
+841,Male,27,Doctor,7.6,7,76,5,Normal,119/78,71,9500,None
+842,Female,29,Teacher,6.9,6,49,6,Overweight,131/84,80,5700,Insomnia
+843,Male,32,Software Engineer,6.1,5,44,7,Obese,140/89,86,5000,Insomnia
+844,Female,30,Nurse,6.4,6,51,6,Normal,126/82,74,7100,None
+845,Male,28,Sales Representative,5.6,4,31,8,Obese,146/93,87,3000,Sleep Apnea
+846,Female,27,Doctor,7.5,7,70,5,Normal,118/77,70,8800,None
+847,Male,31,Teacher,6.8,6,52,6,Overweight,133/85,81,5600,Insomnia
+848,Female,29,Software Engineer,6,5,43,7,Obese,138/88,84,4700,Insomnia
+849,Male,30,Nurse,6.3,6,50,6,Normal,127/82,74,7300,None
+850,Female,32,Sales Representative,5.7,4,34,8,Obese,147/94,90,2800,Sleep Apnea
+851,Male,29,Doctor,7.8,7,78,5,Normal,117/76,69,9900,None
+852,Female,28,Teacher,6.7,6,51,6,Overweight,132/85,80,6000,Insomnia
+853,Male,31,Software Engineer,6.1,5,45,7,Obese,139/88,85,5050,Insomnia
+854,Female,27,Nurse,6.2,5,48,7,Normal,124/80,76,6800,Sleep Apnea
+855,Male,30,Sales Representative,5.9,4,33,8,Obese,145/92,88,2900,Sleep Apnea
+856,Female,32,Doctor,7.4,7,76,5,Normal,120/78,73,9100,None
+857,Male,29,Teacher,7,6,54,6,Overweight,131/84,79,5400,Insomnia
+858,Female,31,Software Engineer,6.3,6,43,7,Obese,138/87,85,4950,Insomnia
+859,Male,27,Nurse,6.4,6,52,6,Normal,127/82,75,7500,None
+860,Female,30,Sales Representative,5.6,4,35,8,Obese,146/93,89,3050,Sleep Apnea
+861,Male,28,Doctor,7.7,7,77,5,Normal,119/79,71,9700,None
+862,Female,27,Teacher,6.9,6,53,6,Overweight,132/85,80,5950,Insomnia
+863,Male,30,Software Engineer,6.2,5,44,7,Obese,140/88,86,5150,Insomnia
+864,Female,29,Nurse,6.3,6,50,6,Normal,124/81,76,7250,None
+865,Male,31,Sales Representative,5.8,4,32,8,Obese,145/92,88,2800,Sleep Apnea
+866,Female,30,Doctor,7.5,7,74,5,Normal,119/78,72,9050,None
+867,Male,32,Teacher,6.7,6,55,6,Overweight,133/84,80,5650,Insomnia
+868,Female,28,Software Engineer,6.1,5,43,7,Obese,139/88,84,4800,Insomnia
+869,Male,29,Nurse,6.4,6,52,6,Normal,126/82,75,7400,None
+870,Female,31,Sales Representative,5.7,4,34,8,Obese,146/93,89,3000,Sleep Apnea
+871,Male,30,Doctor,7.6,7,76,5,Normal,118/78,71,9600,None
+872,Female,29,Teacher,6.8,6,50,6,Overweight,131/84,81,5800,Insomnia
+873,Male,28,Software Engineer,6.2,5,44,7,Obese,138/88,85,4950,Insomnia
+874,Female,33,Nurse,6,5,46,7,Normal,125/81,77,7000,Sleep Apnea
+875,Male,27,Sales Representative,5.9,4,32,8,Obese,144/92,88,2850,Sleep Apnea
+876,Female,32,Doctor,7.4,7,75,5,Normal,120/78,73,9150,None
+877,Male,29,Teacher,7,6,54,6,Overweight,132/85,79,5450,Insomnia
+878,Female,31,Software Engineer,6.3,6,43,7,Obese,138/87,85,5000,Insomnia
+879,Male,28,Nurse,6.5,6,53,6,Normal,127/82,74,7450,None
+880,Female,30,Sales Representative,5.6,4,34,8,Obese,147/94,90,2950,Sleep Apnea
+881,Male,29,Doctor,7.7,7,77,5,Normal,118/78,70,9800,None
+882,Female,28,Teacher,6.7,6,51,6,Overweight,132/85,80,6000,Insomnia
+883,Male,31,Software Engineer,6.1,5,45,7,Obese,140/89,86,5050,Insomnia
+884,Female,27,Nurse,6.3,6,48,7,Normal,124/80,76,6850,Sleep Apnea
+885,Male,30,Sales Representative,5.7,4,33,8,Obese,145/92,88,2750,Sleep Apnea
+886,Female,31,Doctor,7.5,7,76,5,Normal,119/78,72,9100,None
+887,Male,29,Teacher,6.9,6,54,6,Overweight,131/84,80,5600,Insomnia
+888,Female,31,Software Engineer,6.3,6,43,7,Obese,138/88,85,4950,Insomnia
+889,Male,27,Nurse,6.4,6,52,6,Normal,126/82,74,7350,None
+890,Female,30,Sales Representative,5.7,4,34,8,Obese,146/93,89,2900,Sleep Apnea
+891,Male,28,Doctor,7.8,7,78,5,Normal,117/76,69,10000,None
+892,Female,29,Teacher,6.8,6,50,6,Overweight,132/85,81,5850,Insomnia
+893,Male,31,Software Engineer,6.2,5,44,7,Obese,139/88,85,5100,Insomnia
+894,Female,28,Nurse,6.3,6,50,6,Normal,124/81,76,7200,None
+895,Male,30,Sales Representative,5.9,4,33,8,Obese,145/92,88,2800,Sleep Apnea
+896,Female,32,Doctor,7.6,7,75,5,Normal,119/78,72,9200,None
+897,Male,29,Teacher,7,6,54,6,Overweight,132/84,79,5400,Insomnia
+898,Female,30,Software Engineer,6.1,5,43,7,Obese,138/87,85,4900,Insomnia
+899,Male,28,Nurse,6.4,6,52,6,Normal,126/82,75,7400,None
+900,Female,31,Sales Representative,5.7,4,35,8,Obese,147/94,90,2950,Sleep Apnea
+900,Male,28,Software Engineer,6,5,38,7,Overweight,131/86,80,4800,Insomnia
+901,Female,29,Doctor,7.6,7,75,5,Normal,120/80,72,9000,None
+902,Male,30,Sales Representative,5.8,4,28,8,Obese,142/91,88,3100,Sleep Apnea
+903,Female,27,Teacher,6.4,6,40,6,Overweight,129/84,78,4500,None
+904,Male,28,Software Engineer,6.1,6,42,7,Overweight,132/87,81,5000,Insomnia
+905,Female,29,Doctor,7.5,7,73,5,Normal,118/79,70,8500,None
+906,Male,30,Sales Representative,5.7,4,30,9,Obese,145/92,89,2800,Sleep Apnea
+907,Female,28,Teacher,6.3,6,41,6,Overweight,130/86,79,4400,None
+908,Male,29,Software Engineer,6,5,39,7,Overweight,134/88,82,4900,Insomnia
+909,Female,30,Doctor,7.7,7,76,5,Normal,119/80,71,8700,None
+910,Male,28,Sales Representative,5.9,4,31,8,Obese,143/91,87,3000,Sleep Apnea
+911,Female,29,Teacher,6.4,6,43,6,Overweight,128/83,77,4600,None
+912,Male,27,Software Engineer,6,5,40,7,Overweight,135/89,83,5100,Insomnia
+913,Female,28,Doctor,7.8,7,78,5,Normal,117/78,69,9100,None
+914,Male,30,Sales Representative,5.8,4,29,9,Obese,146/93,90,2700,Sleep Apnea
+915,Female,27,Teacher,6.5,6,44,6,Overweight,129/85,78,4300,None
+916,Male,28,Software Engineer,6.2,6,41,7,Overweight,133/88,82,5200,Insomnia
+917,Female,29,Doctor,7.6,7,77,5,Normal,121/81,72,8800,None
+918,Male,30,Sales Representative,5.9,4,30,8,Obese,144/92,88,2900,Sleep Apnea
+919,Female,27,Teacher,6.3,6,42,6,Overweight,127/83,76,4400,None
+920,Male,29,Software Engineer,6.1,5,38,7,Overweight,136/90,84,4950,Insomnia
+921,Female,30,Doctor,7.7,7,75,5,Normal,118/79,70,9200,None
+922,Male,28,Sales Representative,5.8,4,28,8,Obese,143/90,86,3050,Sleep Apnea
+923,Female,27,Teacher,6.4,6,40,6,Overweight,130/86,79,4550,None
+924,Male,29,Software Engineer,6,5,39,7,Overweight,132/87,81,4850,Insomnia
+925,Female,30,Doctor,7.8,7,78,5,Normal,119/80,71,8950,None
+926,Male,30,Sales Representative,5.7,4,29,9,Obese,147/94,91,2600,Sleep Apnea
+927,Female,28,Teacher,6.5,6,44,6,Overweight,129/85,78,4350,None
+928,Male,27,Software Engineer,6.1,5,40,7,Overweight,134/88,82,5050,Insomnia
+929,Female,29,Doctor,7.5,7,73,5,Normal,121/80,72,8800,None
+930,Male,28,Sales Representative,5.9,4,30,8,Obese,142/91,87,3000,Sleep Apnea
+931,Female,30,Teacher,6.3,6,42,6,Overweight,128/84,77,4500,None
+932,Male,29,Software Engineer,6,5,39,7,Overweight,135/89,83,5000,Insomnia
+933,Female,28,Doctor,7.7,7,76,5,Normal,117/78,69,9100,None
+934,Male,30,Sales Representative,5.8,4,28,9,Obese,146/93,89,2750,Sleep Apnea
+935,Female,27,Teacher,6.4,6,43,6,Overweight,130/86,79,4450,None
+936,Male,28,Software Engineer,6.2,6,41,7,Overweight,133/88,82,5150,Insomnia
+937,Female,29,Doctor,7.6,7,77,5,Normal,118/79,70,8850,None
+938,Male,30,Sales Representative,5.9,4,29,8,Obese,144/92,88,2950,Sleep Apnea
+939,Female,27,Teacher,6.5,6,44,6,Overweight,128/83,76,4300,None
+940,Male,29,Software Engineer,6.1,5,38,7,Overweight,136/90,84,5050,Insomnia
+941,Female,30,Doctor,7.7,7,75,5,Normal,120/80,71,9300,None
+942,Male,28,Sales Representative,5.7,4,28,9,Obese,145/93,89,2800,Sleep Apnea
+943,Female,27,Teacher,6.4,6,40,6,Overweight,129/85,78,4450,None
+944,Male,29,Software Engineer,6,5,39,7,Overweight,134/88,82,4950,Insomnia
+945,Female,28,Doctor,7.8,7,78,5,Normal,119/80,72,9150,None
+946,Male,30,Sales Representative,5.8,4,30,8,Obese,147/94,90,2700,Sleep Apnea
+947,Female,27,Teacher,6.3,6,42,6,Overweight,128/84,77,4400,None
+948,Male,28,Software Engineer,6.2,6,41,7,Overweight,132/87,81,5100,Insomnia
+949,Female,29,Doctor,7.6,7,76,5,Normal,118/79,70,9050,None
+950,Male,28,Sales Representative,5.9,4,29,8,Obese,143/91,87,3050,Sleep Apnea
+951,Female,30,Teacher,6.4,6,41,6,Overweight,130/85,78,4450,None
+952,Male,29,Software Engineer,6.1,5,40,7,Overweight,135/89,83,5150,Insomnia
+953,Female,28,Doctor,7.7,7,77,5,Normal,118/80,71,9200,None
+954,Male,30,Sales Representative,5.8,4,29,9,Obese,146/93,89,2700,Sleep Apnea
+955,Female,27,Teacher,6.5,6,43,6,Overweight,129/84,77,4550,None
+956,Male,28,Software Engineer,6,5,39,7,Overweight,134/87,82,5050,Insomnia
+957,Female,29,Doctor,7.8,7,78,5,Normal,117/79,70,9300,None
+958,Male,30,Sales Representative,5.7,4,28,8,Obese,147/94,90,2650,Sleep Apnea
+959,Female,27,Teacher,6.4,6,40,6,Overweight,130/86,79,4500,None
+960,Male,29,Software Engineer,6.2,5,41,7,Overweight,133/88,82,5200,Insomnia
+961,Female,30,Doctor,7.6,7,75,5,Normal,119/80,71,9150,None
+962,Male,28,Sales Representative,5.9,4,30,8,Obese,144/92,88,3000,Sleep Apnea
+963,Female,27,Teacher,6.3,6,41,6,Overweight,129/85,78,4600,None
+964,Male,29,Software Engineer,6,5,40,7,Overweight,135/89,83,4950,Insomnia
+965,Female,28,Doctor,7.7,7,76,5,Normal,118/79,70,9200,None
+966,Male,30,Sales Representative,5.8,4,29,9,Obese,147/93,89,2850,Sleep Apnea
+967,Female,27,Teacher,6.5,6,42,6,Overweight,128/84,77,4550,None
+968,Male,28,Software Engineer,6.1,5,39,7,Overweight,134/88,82,5150,Insomnia
+969,Female,29,Doctor,7.8,7,77,5,Normal,117/78,69,9100,None
+970,Male,30,Sales Representative,5.9,4,30,8,Obese,143/92,88,2900,Sleep Apnea
+971,Female,27,Teacher,6.3,6,41,6,Overweight,129/83,76,4400,None
+972,Male,29,Software Engineer,6.1,5,40,7,Overweight,136/90,84,5200,Insomnia
+973,Female,30,Doctor,7.7,7,75,5,Normal,118/79,70,9300,None
+974,Male,28,Sales Representative,5.8,4,28,9,Obese,145/93,89,2950,Sleep Apnea
+975,Female,27,Teacher,6.4,6,43,6,Overweight,129/85,78,4500,None
+976,Male,29,Software Engineer,6,5,39,7,Overweight,134/87,82,5100,Insomnia
+977,Female,28,Doctor,7.8,7,78,5,Normal,119/80,71,9250,None
+978,Male,30,Sales Representative,5.7,4,29,9,Obese,147/94,90,2650,Sleep Apnea
+979,Female,27,Teacher,6.5,6,42,6,Overweight,130/86,79,4450,None
+980,Male,28,Software Engineer,6.2,6,41,7,Overweight,133/88,82,5250,Insomnia
+981,Female,29,Doctor,7.6,7,77,5,Normal,118/79,70,9100,None
+982,Male,30,Sales Representative,5.9,4,30,8,Obese,144/92,88,2950,Sleep Apnea
+983,Female,27,Teacher,6.3,6,41,6,Overweight,129/84,77,4300,None
+984,Male,29,Software Engineer,6.1,5,40,7,Overweight,135/88,83,5150,Insomnia
+985,Female,28,Doctor,7.7,7,75,5,Normal,117/78,69,9250,None
+986,Male,30,Sales Representative,5.8,4,29,9,Obese,146/93,89,2750,Sleep Apnea
+987,Female,27,Teacher,6.4,6,42,6,Overweight,128/84,77,4500,None
+988,Male,28,Software Engineer,6,5,39,7,Overweight,134/87,82,5000,Insomnia
+989,Female,29,Doctor,7.8,7,76,5,Normal,118/80,71,9300,None
+990,Male,30,Sales Representative,5.7,4,28,8,Obese,147/94,90,2700,Sleep Apnea
+991,Female,27,Teacher,6.5,6,43,6,Overweight,129/86,78,4400,None
+992,Male,29,Software Engineer,6.2,6,41,7,Overweight,133/89,83,5200,Insomnia
+993,Female,30,Doctor,7.7,7,75,5,Normal,117/79,70,9150,None
+994,Male,28,Sales Representative,5.8,4,30,9,Obese,145/93,89,2900,Sleep Apnea
+995,Female,27,Teacher,6.3,6,41,6,Overweight,130/84,77,4500,None
+996,Male,29,Software Engineer,6.1,5,39,7,Overweight,134/88,82,5100,Insomnia
+997,Female,28,Doctor,7.8,7,78,5,Normal,119/80,71,9000,None
+998,Male,30,Sales Representative,5.9,4,29,8,Obese,144/92,88,2850,Sleep Apnea
+999,Female,27,Teacher,6.4,6,42,6,Overweight,129/83,76,4400,None
+1000,Male,28,Software Engineer,6,5,38,7,Overweight,136/90,84,5200,Insomnia
+1001,Female,29,Doctor,7.7,7,76,5,Normal,118/79,71,9100,None
+1002,Male,30,Sales Representative,5.8,4,29,9,Obese,147/94,90,2750,Sleep Apnea
+1003,Female,27,Teacher,6.5,6,42,6,Overweight,130/86,78,4450,None
+1004,Male,29,Software Engineer,6.1,5,39,7,Overweight,135/88,82,5150,Insomnia
+1005,Female,28,Doctor,7.6,7,75,5,Normal,117/78,69,9250,None
+1006,Male,30,Sales Representative,5.7,4,28,8,Obese,146/93,89,2800,Sleep Apnea
+1007,Female,27,Teacher,6.4,6,41,6,Overweight,129/85,77,4350,None
+1008,Male,28,Software Engineer,6,5,40,7,Overweight,134/87,82,5000,Insomnia
+1009,Female,29,Doctor,7.8,7,78,5,Normal,119/79,70,9300,None
+1010,Male,30,Sales Representative,5.9,4,30,8,Obese,144/92,88,2900,Sleep Apnea
+1011,Female,27,Teacher,6.3,6,42,6,Overweight,128/84,77,4400,None
+1012,Male,29,Software Engineer,6.2,6,41,7,Overweight,136/90,84,5200,Insomnia
+1013,Female,30,Doctor,7.6,7,75,5,Normal,118/80,71,9150,None
+1014,Male,28,Sales Representative,5.8,4,29,9,Obese,145/93,89,2950,Sleep Apnea
+1015,Female,27,Teacher,6.4,6,43,6,Overweight,129/86,78,4500,None
+1016,Male,29,Software Engineer,6.1,5,39,7,Overweight,134/88,82,5100,Insomnia
+1017,Female,28,Doctor,7.7,7,76,5,Normal,117/79,70,9050,None
+1018,Male,30,Sales Representative,5.7,4,30,8,Obese,147/94,90,2700,Sleep Apnea
+1019,Female,27,Teacher,6.5,6,42,6,Overweight,130/85,78,4450,None
+1020,Male,28,Software Engineer,6,5,38,7,Overweight,136/89,83,5200,Insomnia
+1021,Female,29,Doctor,7.8,7,78,5,Normal,118/79,71,9000,None
+1022,Male,30,Sales Representative,5.8,4,29,8,Obese,145/92,88,2850,Sleep Apnea
+1023,Female,27,Teacher,6.4,6,41,6,Overweight,129/84,77,4500,None
+1024,Male,29,Software Engineer,6.1,5,40,7,Overweight,134/87,82,5150,Insomnia
+1025,Female,28,Doctor,7.7,7,77,5,Normal,117/80,70,9100,None
+1026,Male,30,Sales Representative,5.7,4,28,9,Obese,147/94,89,2900,Sleep Apnea
+1027,Female,27,Teacher,6.5,6,43,6,Overweight,128/83,76,4400,None
+1028,Male,28,Software Engineer,6.2,6,41,7,Overweight,133/88,82,5250,Insomnia
+1029,Female,29,Doctor,7.8,7,76,5,Normal,118/80,71,9200,None
+1030,Male,30,Sales Representative,5.9,4,30,8,Obese,144/93,88,3000,Sleep Apnea
+1031,Female,27,Teacher,6.3,6,41,6,Overweight,129/84,77,4300,None
+1032,Male,29,Software Engineer,6.1,5,40,7,Overweight,135/89,83,5150,Insomnia
+1033,Female,30,Doctor,7.7,7,75,5,Normal,118/79,70,9250,None
+1034,Male,28,Sales Representative,5.8,4,29,9,Obese,145/93,89,2950,Sleep Apnea
+1035,Female,27,Teacher,6.4,6,42,6,Overweight,129/85,78,4550,None
+1036,Male,28,Software Engineer,6,5,38,7,Overweight,134/87,82,5050,Insomnia
+1037,Female,29,Doctor,7.8,7,78,5,Normal,118/80,71,9300,None
+1038,Male,30,Sales Representative,5.7,4,29,9,Obese,147/94,90,2650,Sleep Apnea
+1039,Female,27,Teacher,6.4,6,42,6,Overweight,130/86,79,4450,None
+1040,Male,29,Software Engineer,6.2,6,40,7,Overweight,133/89,83,5200,Insomnia
+1041,Female,30,Doctor,7.6,7,76,5,Normal,119/80,71,9150,None
+1042,Male,28,Sales Representative,5.9,4,30,8,Obese,144/92,88,2900,Sleep Apnea
+1043,Female,27,Teacher,6.5,6,41,6,Overweight,129/84,77,4550,None
+1044,Male,29,Software Engineer,6.1,5,40,7,Overweight,134/89,82,5100,Insomnia
+1045,Female,28,Doctor,7.7,7,77,5,Normal,117/79,70,9000,None
+1046,Male,30,Sales Representative,5.8,4,29,9,Obese,145/93,89,2800,Sleep Apnea
+1047,Female,27,Teacher,6.3,6,41,6,Overweight,130/83,76,4400,None
+1048,Male,28,Software Engineer,6.2,6,41,7,Overweight,133/88,83,5250,Insomnia
+1049,Female,29,Doctor,7.7,7,75,5,Normal,118/79,71,9150,None
+1050,Male,30,Sales Representative,5.9,4,29,8,Obese,144/91,87,2850,Sleep Apnea
+1051,Female,27,Teacher,6.4,6,42,6,Overweight,129/85,78,4500,None
+1052,Male,28,Software Engineer,6.1,5,39,7,Overweight,134/87,82,5000,Insomnia
+1053,Female,29,Doctor,7.6,7,75,5,Normal,118/80,71,9200,None
+1054,Male,30,Sales Representative,5.8,4,30,9,Obese,146/93,89,2700,Sleep Apnea
+1055,Female,27,Teacher,6.5,6,41,6,Overweight,128/84,77,4550,None
+1056,Male,29,Software Engineer,6.2,6,41,7,Overweight,135/88,83,5150,Insomnia
+1057,Female,28,Doctor,7.8,7,78,5,Normal,117/79,70,9100,None
+1058,Male,30,Sales Representative,5.7,4,29,8,Obese,147/94,90,2750,Sleep Apnea
+1059,Female,27,Teacher,6.4,6,42,6,Overweight,130/85,79,4400,None
+1060,Male,28,Software Engineer,6,5,38,7,Overweight,136/89,82,5200,Insomnia
+1061,Female,29,Doctor,7.8,7,78,5,Normal,118/80,70,9000,None
+1062,Male,30,Sales Representative,5.9,4,30,8,Obese,145/92,88,2900,Sleep Apnea
+1063,Female,27,Teacher,6.3,6,41,6,Overweight,129/85,77,4500,None
+1064,Male,29,Software Engineer,6.1,5,40,7,Overweight,134/87,83,5100,Insomnia
+1065,Female,28,Doctor,7.7,7,76,5,Normal,118/79,70,9200,None
+1066,Male,30,Sales Representative,5.8,4,29,9,Obese,146/94,89,2950,Sleep Apnea
+1067,Female,27,Teacher,6.4,6,42,6,Overweight,128/83,76,4400,None
+1068,Male,28,Software Engineer,6.2,6,41,7,Overweight,133/89,83,5250,Insomnia
+1069,Female,29,Doctor,7.7,7,75,5,Normal,118/80,71,9300,None
+1070,Male,30,Sales Representative,5.7,4,28,8,Obese,147/94,90,2700,Sleep Apnea
+1071,Female,27,Teacher,6.3,6,41,6,Overweight,129/84,77,4300,None
+1072,Male,29,Software Engineer,6,5,39,7,Overweight,134/88,82,4950,Insomnia
+1073,Female,28,Doctor,7.8,7,77,5,Normal,118/80,70,9150,None
+1074,Male,30,Sales Representative,5.8,4,29,9,Obese,146/93,89,2800,Sleep Apnea
+1075,Female,27,Teacher,6.4,6,41,6,Overweight,129/85,78,4500,None
+1076,Male,28,Software Engineer,6.2,6,41,7,Overweight,133/88,83,5200,Insomnia
+1077,Female,29,Doctor,7.7,7,76,5,Normal,117/79,70,9050,None
+1078,Male,30,Sales Representative,5.9,4,30,8,Obese,145/92,88,2850,Sleep Apnea
+1079,Female,27,Teacher,6.5,6,42,6,Overweight,130/86,78,4400,None
+1080,Male,28,Software Engineer,6.1,5,40,7,Overweight,135/89,83,5150,Insomnia
+1081,Female,30,Doctor,7.8,7,78,5,Normal,118/80,71,9250,None
+1082,Male,30,Sales Representative,5.8,4,29,9,Obese,146/93,89,2700,Sleep Apnea
+1083,Female,27,Teacher,6.4,6,41,6,Overweight,129/83,77,4550,None
+1084,Male,29,Software Engineer,6.2,6,41,7,Overweight,134/87,82,5050,Insomnia
+1085,Female,28,Doctor,7.7,7,76,5,Normal,119/80,71,9150,None
+1086,Male,30,Sales Representative,5.9,4,30,8,Obese,144/92,88,2900,Sleep Apnea
+1087,Female,27,Teacher,6.3,6,41,6,Overweight,128/84,77,4450,None
+1088,Male,28,Software Engineer,6,5,38,7,Overweight,134/88,82,5100,Insomnia
+1089,Female,29,Doctor,7.8,7,76,5,Normal,118/79,70,9000,None
+1090,Male,30,Sales Representative,5.8,4,29,9,Obese,146/93,89,2700,Sleep Apnea
+1091,Female,27,Teacher,6.5,6,42,6,Overweight,129/85,78,4600,None
+1092,Male,29,Software Engineer,6.2,6,41,7,Overweight,133/88,82,5250,Insomnia
+1093,Female,30,Doctor,7.7,7,75,5,Normal,118/79,71,9100,None
+1094,Male,28,Sales Representative,5.7,4,28,9,Obese,147/94,90,2800,Sleep Apnea
+1095,Female,27,Teacher,6.4,6,41,6,Overweight,129/84,77,4400,None
+1096,Male,29,Software Engineer,6.1,5,40,7,Overweight,135/89,83,5200,Insomnia
+1097,Female,28,Doctor,7.8,7,78,5,Normal,117/78,70,9300,None
+1098,Male,30,Sales Representative,5.9,4,30,8,Obese,144/92,88,2850,Sleep Apnea
+1099,Female,27,Teacher,6.3,6,41,6,Overweight,130/85,78,4500,None
+1100,Male,28,Software Engineer,6,5,38,7,Overweight,134/87,82,4950,Insomnia
+1101,Female,29,Doctor,7.7,7,77,5,Normal,118/80,71,9150,None
+1102,Male,30,Sales Representative,5.8,4,28,9,Obese,147/94,89,2750,Sleep Apnea
+1103,Female,27,Teacher,6.5,6,42,6,Overweight,130/86,79,4450,None
+1104,Male,29,Software Engineer,6.2,6,41,7,Overweight,133/89,83,5200,Insomnia
+1105,Female,30,Doctor,7.8,7,78,5,Normal,117/78,69,9200,None
+1106,Male,30,Sales Representative,5.7,4,29,8,Obese,146/93,89,2800,Sleep Apnea
+1107,Female,27,Teacher,6.4,6,41,6,Overweight,129/85,77,4400,None
+1108,Male,28,Software Engineer,6.1,5,38,7,Overweight,134/88,82,5100,Insomnia
+1109,Female,29,Doctor,7.7,7,76,5,Normal,118/79,70,9050,None
+1110,Male,30,Sales Representative,5.8,4,29,9,Obese,145/93,89,2900,Sleep Apnea
+1111,Female,27,Teacher,6.5,6,42,6,Overweight,130/84,77,4550,None
+1112,Male,29,Software Engineer,6,5,40,7,Overweight,136/89,83,4950,Insomnia
+1113,Female,30,Doctor,7.8,7,75,5,Normal,119/80,71,9150,None
+1114,Male,30,Sales Representative,5.9,4,30,8,Obese,145/92,88,2850,Sleep Apnea
+1115,Female,27,Teacher,6.3,6,41,6,Overweight,129/84,77,4500,None
+1116,Male,29,Software Engineer,6.1,5,39,7,Overweight,134/87,82,5000,Insomnia
+1117,Female,28,Doctor,7.7,7,76,5,Normal,118/79,70,9300,None
+1118,Male,30,Sales Representative,5.8,4,29,9,Obese,147/94,89,2700,Sleep Apnea
+1119,Female,27,Teacher,6.4,6,41,6,Overweight,130/86,79,4450,None
+1120,Male,28,Software Engineer,6.2,6,41,7,Overweight,133/89,83,5250,Insomnia
+1121,Female,29,Doctor,7.8,7,76,5,Normal,118/80,71,9200,None
+1122,Male,30,Sales Representative,5.9,4,30,8,Obese,144/92,88,2900,Sleep Apnea
+1123,Female,27,Teacher,6.3,6,41,6,Overweight,129/85,77,4500,None
+1124,Male,29,Software Engineer,6,5,38,7,Overweight,136/89,82,5100,Insomnia
+1125,Female,28,Doctor,7.7,7,75,5,Normal,118/79,70,9150,None
+1126,Male,30,Sales Representative,5.8,4,29,9,Obese,146/93,89,2750,Sleep Apnea
+1127,Female,27,Teacher,6.4,6,42,6,Overweight,130/84,77,4400,None
+1128,Male,28,Software Engineer,6.2,6,41,7,Overweight,134/88,83,5200,Insomnia
+1129,Female,29,Doctor,7.8,7,78,5,Normal,117/79,70,9300,None
+1130,Male,30,Sales Representative,5.7,4,28,8,Obese,147/93,89,2700,Sleep Apnea
+1131,Female,27,Teacher,6.4,6,41,6,Overweight,129/85,78,4450,None
+1132,Male,29,Software Engineer,6.1,5,39,7,Overweight,135/88,82,5150,Insomnia
+1133,Female,30,Doctor,7.7,7,75,5,Normal,118/80,71,9150,None
+1134,Male,30,Sales Representative,5.8,4,30,9,Obese,146/94,89,2850,Sleep Apnea
+1135,Female,27,Teacher,6.3,6,41,6,Overweight,130/83,76,4550,None
+1136,Male,28,Software Engineer,6,5,38,7,Overweight,136/89,83,5200,Insomnia
+1137,Female,29,Doctor,7.8,7,77,5,Normal,118/79,70,9300,None
+1138,Male,30,Sales Representative,5.9,4,29,8,Obese,144/92,88,2950,Sleep Apnea
+1139,Female,27,Teacher,6.4,6,41,6,Overweight,129/84,77,4500,None
+1140,Male,28,Software Engineer,6.2,6,41,7,Overweight,133/88,82,5100,Insomnia
+1141,Female,29,Doctor,7.7,7,76,5,Normal,118/79,71,9200,None
+1142,Male,30,Sales Representative,5.8,4,28,9,Obese,147/93,89,2750,Sleep Apnea
+1143,Female,27,Teacher,6.3,6,41,6,Overweight,130/85,78,4400,None
+1144,Male,29,Software Engineer,6.1,5,39,7,Overweight,134/87,82,5000,Insomnia
+1145,Female,28,Doctor,7.7,7,76,5,Normal,118/79,70,9000,None
+1146,Male,30,Sales Representative,5.8,4,30,9,Obese,147/94,89,2700,Sleep Apnea
+1147,Female,27,Teacher,6.4,6,41,6,Overweight,129/83,76,4500,None
+1148,Male,28,Software Engineer,6.2,6,41,7,Overweight,133/89,83,5200,Insomnia
+1149,Female,29,Doctor,7.8,7,76,5,Normal,117/78,69,9100,None
+1150,Male,30,Sales Representative,5.9,4,30,8,Obese,144/92,88,2850,Sleep Apnea
+1151,Female,27,Teacher,6.5,6,42,6,Overweight,130/84,77,4500,None
+1152,Male,29,Software Engineer,6.1,5,40,7,Overweight,135/88,82,5100,Insomnia
+1153,Female,28,Doctor,7.7,7,75,5,Normal,118/80,71,9150,None
+1154,Male,30,Sales Representative,5.7,4,29,9,Obese,147/94,89,2700,Sleep Apnea
+1155,Female,27,Teacher,6.4,6,41,6,Overweight,129/85,78,4550,None
+1156,Male,28,Software Engineer,6,5,38,7,Overweight,134/87,82,5000,Insomnia
+1157,Female,29,Doctor,7.8,7,78,5,Normal,118/80,70,9300,None
+1158,Male,30,Sales Representative,5.9,4,30,8,Obese,144/92,88,2900,Sleep Apnea
+1159,Female,27,Teacher,6.3,6,41,6,Overweight,130/85,78,4400,None
+1160,Male,28,Software Engineer,6.2,6,41,7,Overweight,133/88,82,5250,Insomnia
+1161,Female,29,Doctor,7.7,7,76,5,Normal,118/79,70,9200,None
+1162,Male,30,Sales Representative,5.8,4,29,9,Obese,147/93,89,2750,Sleep Apnea
+1163,Female,27,Teacher,6.4,6,41,6,Overweight,129/84,77,4500,None
+1164,Male,29,Software Engineer,6,5,38,7,Overweight,136/89,83,5100,Insomnia
+1165,Female,28,Doctor,7.7,7,75,5,Normal,118/80,71,9150,None
+1166,Male,30,Sales Representative,5.9,4,30,8,Obese,145/92,88,2900,Sleep Apnea
+1167,Female,27,Teacher,6.3,6,41,6,Overweight,129/84,77,4500,None
+1168,Male,28,Software Engineer,6.1,5,39,7,Overweight,134/88,82,5050,Insomnia
+1169,Female,29,Doctor,7.8,7,76,5,Normal,118/79,70,9100,None
+1170,Male,30,Sales Representative,5.8,4,29,9,Obese,146/93,89,2800,Sleep Apnea
+1171,Female,27,Teacher,6.4,6,41,6,Overweight,129/85,78,4550,None
+1172,Male,29,Software Engineer,6.2,6,41,7,Overweight,133/89,83,5150,Insomnia
+1173,Female,28,Doctor,7.7,7,75,5,Normal,118/80,71,9250,None
+1174,Male,30,Sales Representative,5.9,4,29,8,Obese,144/92,88,2850,Sleep Apnea
+1175,Female,27,Teacher,6.4,6,42,6,Overweight,130/86,79,4500,None
+1176,Male,28,Software Engineer,6.1,5,40,7,Overweight,135/88,83,5200,Insomnia
+1177,Female,29,Doctor,7.8,7,78,5,Normal,118/79,70,9300,None
+1178,Male,30,Sales Representative,5.7,4,29,9,Obese,147/94,89,2700,Sleep Apnea
+1179,Female,27,Teacher,6.4,6,41,6,Overweight,129/84,77,4450,None
+1180,Male,28,Software Engineer,6.2,6,41,7,Overweight,133/88,83,5250,Insomnia
+1181,Female,29,Doctor,7.7,7,76,5,Normal,118/79,71,9200,None
+1182,Male,30,Sales Representative,5.9,4,30,8,Obese,145/92,88,2900,Sleep Apnea
+1183,Female,27,Teacher,6.3,6,41,6,Overweight,130/85,78,4500,None
+1184,Male,29,Software Engineer,6,5,39,7,Overweight,134/89,82,4950,Insomnia
+1185,Female,28,Doctor,7.8,7,77,5,Normal,118/80,71,9250,None
+1186,Male,30,Sales Representative,5.8,4,29,8,Obese,146/94,89,2750,Sleep Apnea
+1187,Female,27,Teacher,6.4,6,42,6,Overweight,130/83,76,4450,None
+1188,Male,28,Software Engineer,6.1,5,40,7,Overweight,135/88,83,5200,Insomnia
+1189,Female,29,Doctor,7.7,7,75,5,Normal,117/79,70,9150,None
+1190,Male,30,Sales Representative,5.9,4,30,8,Obese,145/92,88,2850,Sleep Apnea
+1191,Female,27,Teacher,6.3,6,41,6,Overweight,129/84,77,4500,None
+1192,Male,29,Software Engineer,6,5,38,7,Overweight,134/87,82,5050,Insomnia
+1193,Female,28,Doctor,7.8,7,78,5,Normal,118/80,70,9300,None
+1194,Male,30,Sales Representative,5.7,4,29,9,Obese,146/93,89,2700,Sleep Apnea
+1195,Female,27,Teacher,6.4,6,42,6,Overweight,130/85,78,4550,None
+1196,Male,28,Software Engineer,6.2,6,41,7,Overweight,133/89,83,5200,Insomnia
+1197,Female,29,Doctor,7.7,7,76,5,Normal,118/79,71,9150,None
+1198,Male,30,Sales Representative,5.9,4,30,8,Obese,144/92,88,2900,Sleep Apnea
+1199,Female,27,Teacher,6.3,6,41,6,Overweight,129/85,77,4500,None
+1200,Male,28,Software Engineer,6.1,5,40,7,Overweight,135/88,83,5150,Insomnia
